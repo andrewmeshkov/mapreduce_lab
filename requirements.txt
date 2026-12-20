@@ -1,0 +1,5 @@
+duckdb==2.0.1
+boto3==1.43.108
+psutil==7.0.0
+requests
+playwright

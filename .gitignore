@@ -1,0 +1,12 @@
+state/
+__pycache__/
+*.exe
+*.duckdb_extension
+hh3.zip
+jobs.jsonl
+measurement.json
+counts.jsonl
+
+base.jsonl
+sql.jsonl
+server.zip

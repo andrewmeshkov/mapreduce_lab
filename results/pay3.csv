@@ -1,0 +1,703 @@
+﻿stack,n,paid,median,base,base_n,base_paid,base_median,delta,pct
+java ee + spring framework + sql,23,5,425000.0,spring framework + sql,356,89,185000.0,240000.0,129.73
+java ee + postgresql + sql,12,5,425000.0,postgresql + sql,190,63,200000.0,225000.0,112.5
+hibernate orm + java ee + sql,14,5,425000.0,hibernate orm + sql,97,33,220000.0,205000.0,93.18
+docker + postgresql + sql,13,6,362500.0,postgresql + sql,190,63,200000.0,162500.0,81.25
+apache tomcat + hibernate orm + postgresql,12,6,362500.0,hibernate orm + postgresql,163,72,212500.0,150000.0,70.59
+java + jms + spring framework,12,8,350000.0,java + spring framework,988,268,205000.0,145000.0,70.73
+rabbitmq + spring boot + spring framework,14,5,350000.0,spring boot + spring framework,64,20,207500.0,142500.0,68.67
+jms + spring boot + spring framework,5,5,350000.0,spring boot + spring framework,64,20,207500.0,142500.0,68.67
+apache tomcat + postgresql + sql,12,6,337500.0,postgresql + sql,190,63,200000.0,137500.0,68.75
+java + rabbitmq + spring boot,14,7,350000.0,java + spring boot,87,27,215000.0,135000.0,62.79
+java + jms + spring boot,7,5,350000.0,java + spring boot,87,27,215000.0,135000.0,62.79
+hibernate orm + java + jms,12,6,350000.0,hibernate orm + java,357,130,220000.0,130000.0,59.09
+hibernate orm + rabbitmq + spring boot,10,6,350000.0,hibernate orm + rabbitmq,33,23,220000.0,130000.0,59.09
+hibernate orm + jms + spring framework,9,6,350000.0,hibernate orm + spring framework,336,115,220000.0,130000.0,59.09
+hibernate orm + jms + rabbitmq,8,5,350000.0,hibernate orm + rabbitmq,33,23,220000.0,130000.0,59.09
+java + jms + rabbitmq,8,5,350000.0,java + rabbitmq,54,27,220000.0,130000.0,59.09
+jms + rabbitmq + spring framework,6,5,350000.0,rabbitmq + spring framework,50,22,220000.0,130000.0,59.09
+hibernate orm + jms + spring boot,7,5,350000.0,hibernate orm + spring boot,24,12,230000.0,120000.0,52.17
+apache tomcat + hibernate orm + sql,13,6,337500.0,hibernate orm + sql,97,33,220000.0,117500.0,53.41
+java + spring framework + unit testing,16,15,320000.0,java + spring framework,988,268,205000.0,115000.0,56.1
+back-end + java + spring framework,10,9,320000.0,java + spring framework,988,268,205000.0,115000.0,56.1
+postgresql + spring framework + английский язык,20,5,305000.0,postgresql + spring framework,365,120,200000.0,105000.0,52.5
+hibernate orm + java ee + postgresql,18,6,317500.0,hibernate orm + postgresql,163,72,212500.0,105000.0,49.41
+docker + kubernetes + spring boot,6,5,305000.0,docker + kubernetes,52,15,200000.0,105000.0,52.5
+kotlin + postgresql + spring framework,44,6,302500.0,postgresql + spring framework,365,120,200000.0,102500.0,51.25
+linux + postgresql + ооп,14,5,245000.0,postgresql + ооп,56,20,142500.0,102500.0,71.93
+java + java ee + sql,34,7,275000.0,java + sql,544,135,180000.0,95000.0,52.78
+linux + sql + ооп,13,5,245000.0,sql + ооп,94,24,150000.0,95000.0,63.33
+java + microservices + spring framework,12,5,300000.0,java + spring framework,988,268,205000.0,95000.0,46.34
+java + kubernetes + spring boot,11,5,305000.0,java + spring boot,87,27,215000.0,90000.0,41.86
+java + kotlin + spring framework,100,14,290000.0,java + spring framework,988,268,205000.0,85000.0,41.46
+java + jenkins + ооп,5,5,245000.0,java + ооп,202,63,160000.0,85000.0,53.12
+docker + java + sql,41,11,262500.0,java + sql,544,135,180000.0,82500.0,45.83
+java + kotlin + postgresql,57,11,280000.0,java + postgresql,460,157,200000.0,80000.0,40.0
+java + java se + ооп,34,16,240000.0,java + ооп,202,63,160000.0,80000.0,50.0
+java + rest + ооп,30,17,240000.0,java + ооп,202,63,160000.0,80000.0,50.0
+mongodb + postgresql + spring framework,19,6,280000.0,postgresql + spring framework,365,120,200000.0,80000.0,40.0
+java + java servlets + ооп,16,8,240000.0,java + ооп,202,63,160000.0,80000.0,50.0
+cистемы управления базами данных + java + ооп,11,8,240000.0,java + ооп,202,63,160000.0,80000.0,50.0
+java + базы данных + ооп,9,8,240000.0,java + ооп,202,63,160000.0,80000.0,50.0
+java + ооп + проведение тестирований,8,8,240000.0,java + ооп,202,63,160000.0,80000.0,50.0
+java + ооп + работа с базами данных,8,8,240000.0,java + ооп,202,63,160000.0,80000.0,50.0
+hibernate orm + java + microservices,5,5,300000.0,hibernate orm + java,357,130,220000.0,80000.0,36.36
+hibernate orm + microservices + spring framework,5,5,300000.0,hibernate orm + spring framework,336,115,220000.0,80000.0,36.36
+docker + spring framework + sql,30,9,262500.0,spring framework + sql,356,89,185000.0,77500.0,41.89
+apache maven + java + java se,29,9,240000.0,apache maven + java,195,56,172500.0,67500.0,39.13
+git + linux + sql,31,9,245000.0,git + sql,237,62,178800.0,66200.0,37.02
+git + java + spring,20,7,250000.0,git + java,505,141,185000.0,65000.0,35.14
+docker + postgresql + spring framework,37,17,262500.0,postgresql + spring framework,365,120,200000.0,62500.0,31.25
+rest + sql + ооп,12,6,212500.0,sql + ооп,94,24,150000.0,62500.0,41.67
+docker + java + postgresql,42,20,261250.0,java + postgresql,460,157,200000.0,61250.0,30.62
+java se + spring framework + sql,48,5,245000.0,spring framework + sql,356,89,185000.0,60000.0,32.43
+oracle + postgresql + spring framework,31,7,260000.0,postgresql + spring framework,365,120,200000.0,60000.0,30.0
+git + java + mysql,28,7,245000.0,git + java,505,141,185000.0,60000.0,32.43
+java + linux + mongodb,7,5,260000.0,java + linux,110,28,200000.0,60000.0,30.0
+java + linux + oracle,7,5,260000.0,java + linux,110,28,200000.0,60000.0,30.0
+hibernate orm + linux + oracle,5,5,260000.0,hibernate orm + linux,34,15,200000.0,60000.0,30.0
+docker + oracle + spring framework,9,6,290000.0,docker + spring framework,101,28,235000.0,55000.0,23.4
+linux + postgresql + spring framework,28,9,250000.0,postgresql + spring framework,365,120,200000.0,50000.0,25.0
+java + mongodb + postgresql,24,9,250000.0,java + postgresql,460,157,200000.0,50000.0,25.0
+apache tomcat + java + postgresql,20,9,250000.0,java + postgresql,460,157,200000.0,50000.0,25.0
+git + mysql + postgresql,17,5,250000.0,git + postgresql,205,73,200000.0,50000.0,25.0
+hibernate orm + spring boot + spring framework,17,10,270000.0,hibernate orm + spring framework,336,115,220000.0,50000.0,22.73
+apache tomcat + postgresql + spring framework,16,7,250000.0,postgresql + spring framework,365,120,200000.0,50000.0,25.0
+linux + spring framework + ооп,15,5,245000.0,spring framework + ооп,134,36,195000.0,50000.0,25.64
+java + linux + postgresql,40,14,247500.0,java + postgresql,460,157,200000.0,47500.0,23.75
+java + mysql + postgresql,27,8,247500.0,java + postgresql,460,157,200000.0,47500.0,23.75
+linux + postgresql + sql,19,8,247500.0,postgresql + sql,190,63,200000.0,47500.0,23.75
+docker + hibernate orm + postgresql,17,13,260000.0,hibernate orm + postgresql,163,72,212500.0,47500.0,22.35
+docker + postgresql + rest,8,6,266250.0,postgresql + rest,60,35,220000.0,46250.0,21.02
+git + rest + sql,27,11,225000.0,git + sql,237,62,178800.0,46200.0,25.84
+java + mongodb + spring framework,48,12,250000.0,java + spring framework,988,268,205000.0,45000.0,21.95
+java se + spring framework + ооп,32,14,240000.0,spring framework + ооп,134,36,195000.0,45000.0,23.08
+rest + spring framework + ооп,25,16,240000.0,spring framework + ооп,134,36,195000.0,45000.0,23.08
+java servlets + spring framework + ооп,22,8,240000.0,spring framework + ооп,134,36,195000.0,45000.0,23.08
+mysql + postgresql + spring framework,19,5,245000.0,postgresql + spring framework,365,120,200000.0,45000.0,22.5
+docker + java + oracle,10,6,290000.0,docker + java,126,32,245000.0,45000.0,18.37
+apache maven + rest + sql,9,5,165000.0,apache maven + sql,72,17,120000.0,45000.0,37.5
+cистемы управления базами данных + spring framework + ооп,8,8,240000.0,spring framework + ооп,134,36,195000.0,45000.0,23.08
+spring framework + базы данных + ооп,8,8,240000.0,spring framework + ооп,134,36,195000.0,45000.0,23.08
+spring framework + ооп + проведение тестирований,8,8,240000.0,spring framework + ооп,134,36,195000.0,45000.0,23.08
+spring framework + ооп + работа с базами данных,8,8,240000.0,spring framework + ооп,134,36,195000.0,45000.0,23.08
+apache maven + java + rest,23,12,216250.0,apache maven + java,195,56,172500.0,43750.0,25.36
+hibernate orm + java + sql,92,32,222500.0,java + sql,544,135,180000.0,42500.0,23.61
+kubernetes + rest + spring framework,11,5,262500.0,rest + spring framework,128,64,220000.0,42500.0,19.32
+postgresql + spring + spring boot,9,5,250000.0,postgresql + spring boot,37,10,207500.0,42500.0,20.48
+apache maven + java + junit,24,6,213750.0,apache maven + java,195,56,172500.0,41250.0,23.91
+docker + java + rest,20,6,261250.0,java + rest,166,74,220000.0,41250.0,18.75
+java + java se + rest,24,18,240000.0,java + java se,167,37,200000.0,40000.0,20.0
+docker + hibernate orm + java,22,13,260000.0,hibernate orm + java,357,130,220000.0,40000.0,18.18
+docker + hibernate orm + spring framework,22,13,260000.0,hibernate orm + spring framework,336,115,220000.0,40000.0,18.18
+apache maven + java se + spring framework,20,8,240000.0,apache maven + spring framework,169,49,200000.0,40000.0,20.0
+mongodb + rest + spring framework,19,5,260000.0,rest + spring framework,128,64,220000.0,40000.0,18.18
+docker + rest + spring framework,18,7,260000.0,rest + spring framework,128,64,220000.0,40000.0,18.18
+java + java se + java servlets,16,9,240000.0,java + java se,167,37,200000.0,40000.0,20.0
+java + java se + базы данных,16,13,240000.0,java + java se,167,37,200000.0,40000.0,20.0
+cистемы управления базами данных + java + java se,13,12,240000.0,java + java se,167,37,200000.0,40000.0,20.0
+java + java se + проведение тестирований,12,12,240000.0,java + java se,167,37,200000.0,40000.0,20.0
+java + java se + работа в команде,12,5,240000.0,java + java se,167,37,200000.0,40000.0,20.0
+git + rest + ооп,11,9,190000.0,git + ооп,108,30,150000.0,40000.0,26.67
+java + java se + работа с базами данных,10,8,240000.0,java + java se,167,37,200000.0,40000.0,20.0
+java + oracle + rest,10,5,260000.0,java + rest,166,74,220000.0,40000.0,18.18
+apache maven + hibernate orm + java se,9,7,240000.0,apache maven + hibernate orm,87,36,200000.0,40000.0,20.0
+linux + postgresql + rest,9,7,260000.0,postgresql + rest,60,35,220000.0,40000.0,18.18
+oracle + postgresql + rest,9,5,260000.0,postgresql + rest,60,35,220000.0,40000.0,18.18
+java + json api + rest,8,5,260000.0,java + rest,166,74,220000.0,40000.0,18.18
+java + rest api + sql,7,5,220000.0,java + sql,544,135,180000.0,40000.0,22.22
+git + soap + ооп,5,5,190000.0,git + ооп,108,30,150000.0,40000.0,26.67
+linux + oracle + postgresql,5,5,260000.0,linux + postgresql,45,16,222500.0,37500.0,16.85
+java + rest + sql,47,16,216250.0,java + sql,544,135,180000.0,36250.0,20.14
+java + java se + spring framework,102,30,240000.0,java + spring framework,988,268,205000.0,35000.0,17.07
+docker + java + spring framework,98,27,240000.0,java + spring framework,988,268,205000.0,35000.0,17.07
+java + kafka + postgresql,45,12,235000.0,java + postgresql,460,157,200000.0,35000.0,17.5
+kafka + postgresql + spring framework,35,8,235000.0,postgresql + spring framework,365,120,200000.0,35000.0,17.5
+java + java servlets + spring framework,29,10,240000.0,java + spring framework,988,268,205000.0,35000.0,17.07
+java + spring framework + работа в команде,29,5,240000.0,java + spring framework,988,268,205000.0,35000.0,17.07
+java + spring framework + базы данных,16,15,240000.0,java + spring framework,988,268,205000.0,35000.0,17.07
+cистемы управления базами данных + java + spring framework,13,13,240000.0,java + spring framework,988,268,205000.0,35000.0,17.07
+java + spring framework + проведение тестирований,12,12,240000.0,java + spring framework,988,268,205000.0,35000.0,17.07
+java + spring + spring boot,10,5,250000.0,java + spring boot,87,27,215000.0,35000.0,16.28
+java + spring framework + работа с базами данных,10,8,240000.0,java + spring framework,988,268,205000.0,35000.0,17.07
+java + oracle + spring framework,47,10,237500.0,java + spring framework,988,268,205000.0,32500.0,15.85
+git + postgresql + rest,22,8,232500.0,git + postgresql,205,73,200000.0,32500.0,16.25
+java + linux + ооп,21,6,192500.0,java + ооп,202,63,160000.0,32500.0,20.31
+hibernate orm + java se + postgresql,18,7,245000.0,hibernate orm + postgresql,163,72,212500.0,32500.0,15.29
+hibernate orm + mysql + postgresql,18,5,245000.0,hibernate orm + postgresql,163,72,212500.0,32500.0,15.29
+hibernate orm + linux + postgresql,17,11,245000.0,hibernate orm + postgresql,163,72,212500.0,32500.0,15.29
+apache maven + hibernate orm + rest,16,10,232500.0,apache maven + hibernate orm,87,36,200000.0,32500.0,16.25
+git + spring framework + английский язык,22,5,215000.0,git + spring framework,357,100,183750.0,31250.0,17.01
+apache maven + git + junit,16,6,213750.0,apache maven + git,118,41,182500.0,31250.0,17.12
+apache tomcat + hibernate orm + java,20,9,250000.0,hibernate orm + java,357,130,220000.0,30000.0,13.64
+git + java se + rest,9,5,225000.0,git + rest,81,28,195000.0,30000.0,15.38
+java se + rest + soap,6,5,200000.0,rest + soap,37,16,170000.0,30000.0,17.65
+git + kotlin + английский язык,5,5,230000.0,git + английский язык,40,9,200000.0,30000.0,15.0
+java + soap + ооп,5,5,190000.0,java + ооп,202,63,160000.0,30000.0,18.75
+java + jdbc + sql,26,5,207500.0,java + sql,544,135,180000.0,27500.0,15.28
+apache maven + docker + java,16,7,200000.0,apache maven + java,195,56,172500.0,27500.0,15.94
+java + mysql + ооп,16,6,187500.0,java + ооп,202,63,160000.0,27500.0,17.19
+apache maven + java + kubernetes,11,7,200000.0,apache maven + java,195,56,172500.0,27500.0,15.94
+postgresql + rest + sql,19,8,226250.0,postgresql + sql,190,63,200000.0,26250.0,13.13
+hibernate orm + spring framework + sql,87,28,210000.0,spring framework + sql,356,89,185000.0,25000.0,13.51
+java + sql + английский язык,41,6,205000.0,java + sql,544,135,180000.0,25000.0,13.89
+git + postgresql + spring boot,21,6,225000.0,git + postgresql,205,73,200000.0,25000.0,12.5
+hibernate orm + mysql + spring framework,21,5,245000.0,hibernate orm + spring framework,336,115,220000.0,25000.0,11.36
+apache maven + rest + spring framework,19,11,225000.0,apache maven + spring framework,169,49,200000.0,25000.0,12.5
+java + mongodb + rest,19,6,245000.0,java + rest,166,74,220000.0,25000.0,11.36
+docker + mongodb + spring framework,14,5,260000.0,docker + spring framework,101,28,235000.0,25000.0,10.64
+hibernate orm + java se + sql,14,5,245000.0,hibernate orm + sql,97,33,220000.0,25000.0,11.36
+hibernate orm + linux + rest,12,9,245000.0,hibernate orm + rest,66,47,220000.0,25000.0,11.36
+linux + rest + spring framework,12,9,245000.0,rest + spring framework,128,64,220000.0,25000.0,11.36
+postgresql + rest + soap,9,5,245000.0,postgresql + rest,60,35,220000.0,25000.0,11.36
+rest + soap + ооп,6,6,195000.0,rest + soap,37,16,170000.0,25000.0,14.71
+git + hibernate orm + sql,45,20,200000.0,git + sql,237,62,178800.0,21200.0,11.86
+git + junit + sql,12,7,200000.0,git + sql,237,62,178800.0,21200.0,11.86
+java + postgresql + sql,171,61,200000.0,java + sql,544,135,180000.0,20000.0,11.11
+hibernate orm + postgresql + spring framework,141,61,220000.0,postgresql + spring framework,365,120,200000.0,20000.0,10.0
+java + linux + sql,54,15,200000.0,java + sql,544,135,180000.0,20000.0,11.11
+hibernate orm + java + ооп,52,22,240000.0,hibernate orm + java,357,130,220000.0,20000.0,9.09
+hibernate orm + spring framework + ооп,52,21,240000.0,hibernate orm + spring framework,336,115,220000.0,20000.0,9.09
+java + postgresql + rest,52,33,220000.0,java + postgresql,460,157,200000.0,20000.0,10.0
+postgresql + rest + spring framework,47,31,220000.0,postgresql + spring framework,365,120,200000.0,20000.0,10.0
+hibernate orm + postgresql + sql,46,19,220000.0,postgresql + sql,190,63,200000.0,20000.0,10.0
+hibernate orm + java se + spring framework,44,21,240000.0,hibernate orm + spring framework,336,115,220000.0,20000.0,9.09
+hibernate orm + java + java se,43,23,240000.0,hibernate orm + java,357,130,220000.0,20000.0,9.09
+java + postgresql + rabbitmq,41,21,220000.0,java + postgresql,460,157,200000.0,20000.0,10.0
+postgresql + rabbitmq + spring framework,38,17,220000.0,postgresql + spring framework,365,120,200000.0,20000.0,10.0
+atlassian jira + java + postgresql,36,17,220000.0,java + postgresql,460,157,200000.0,20000.0,10.0
+java + kafka + sql,32,8,200000.0,java + sql,544,135,180000.0,20000.0,11.11
+java + postgresql + redis,30,21,220000.0,java + postgresql,460,157,200000.0,20000.0,10.0
+atlassian jira + postgresql + spring framework,26,15,220000.0,postgresql + spring framework,365,120,200000.0,20000.0,10.0
+java + jenkins + postgresql,26,17,220000.0,java + postgresql,460,157,200000.0,20000.0,10.0
+postgresql + redis + spring framework,26,20,220000.0,postgresql + spring framework,365,120,200000.0,20000.0,10.0
+java + kubernetes + postgresql,25,13,220000.0,java + postgresql,460,157,200000.0,20000.0,10.0
+apache tomcat + spring framework + sql,24,10,205000.0,spring framework + sql,356,89,185000.0,20000.0,10.81
+jenkins + postgresql + spring framework,23,17,220000.0,postgresql + spring framework,365,120,200000.0,20000.0,10.0
+java + postgresql + spring,22,7,220000.0,java + postgresql,460,157,200000.0,20000.0,10.0
+java se + rest + spring framework,22,18,240000.0,rest + spring framework,128,64,220000.0,20000.0,9.09
+hibernate orm + postgresql + ооп,21,8,232500.0,hibernate orm + postgresql,163,72,212500.0,20000.0,9.41
+intellij idea + postgresql + spring framework,21,15,220000.0,postgresql + spring framework,365,120,200000.0,20000.0,10.0
+angularjs + java + postgresql,20,16,220000.0,java + postgresql,460,157,200000.0,20000.0,10.0
+angularjs + postgresql + spring framework,20,16,220000.0,postgresql + spring framework,365,120,200000.0,20000.0,10.0
+hibernate + java + spring framework,20,5,225000.0,java + spring framework,988,268,205000.0,20000.0,9.76
+intellij idea + java + postgresql,20,15,220000.0,java + postgresql,460,157,200000.0,20000.0,10.0
+hibernate orm + java + java servlets,19,9,240000.0,hibernate orm + java,357,130,220000.0,20000.0,9.09
+hibernate orm + java se + rest,19,19,240000.0,hibernate orm + rest,66,47,220000.0,20000.0,9.09
+hibernate orm + java servlets + spring framework,17,8,240000.0,hibernate orm + spring framework,336,115,220000.0,20000.0,9.09
+java + rest + базы данных,15,14,240000.0,java + rest,166,74,220000.0,20000.0,9.09
+hibernate orm + rest + ооп,14,14,240000.0,hibernate orm + rest,66,47,220000.0,20000.0,9.09
+hibernate orm + spring framework + базы данных,14,13,240000.0,hibernate orm + spring framework,336,115,220000.0,20000.0,9.09
+cистемы управления базами данных + hibernate orm + java,13,13,240000.0,hibernate orm + java,357,130,220000.0,20000.0,9.09
+cистемы управления базами данных + hibernate orm + spring framework,13,13,240000.0,hibernate orm + spring framework,336,115,220000.0,20000.0,9.09
+cистемы управления базами данных + java + rest,13,13,240000.0,java + rest,166,74,220000.0,20000.0,9.09
+hibernate orm + java + базы данных,13,13,240000.0,hibernate orm + java,357,130,220000.0,20000.0,9.09
+rest + spring framework + базы данных,13,13,240000.0,rest + spring framework,128,64,220000.0,20000.0,9.09
+cистемы управления базами данных + hibernate orm + rest,12,12,240000.0,hibernate orm + rest,66,47,220000.0,20000.0,9.09
+cистемы управления базами данных + rest + spring framework,12,12,240000.0,rest + spring framework,128,64,220000.0,20000.0,9.09
+hibernate orm + java + проведение тестирований,12,12,240000.0,hibernate orm + java,357,130,220000.0,20000.0,9.09
+hibernate orm + rest + базы данных,12,12,240000.0,hibernate orm + rest,66,47,220000.0,20000.0,9.09
+hibernate orm + rest + проведение тестирований,12,12,240000.0,hibernate orm + rest,66,47,220000.0,20000.0,9.09
+hibernate orm + spring framework + проведение тестирований,12,12,240000.0,hibernate orm + spring framework,336,115,220000.0,20000.0,9.09
+java + rest + проведение тестирований,12,12,240000.0,java + rest,166,74,220000.0,20000.0,9.09
+rest + spring framework + проведение тестирований,12,12,240000.0,rest + spring framework,128,64,220000.0,20000.0,9.09
+java + java servlets + rest,11,8,240000.0,java + rest,166,74,220000.0,20000.0,9.09
+java servlets + rest + spring framework,10,8,240000.0,rest + spring framework,128,64,220000.0,20000.0,9.09
+hibernate orm + java + работа с базами данных,9,9,240000.0,hibernate orm + java,357,130,220000.0,20000.0,9.09
+hibernate orm + java servlets + rest,9,8,240000.0,hibernate orm + rest,66,47,220000.0,20000.0,9.09
+java + rest + работа с базами данных,9,9,240000.0,java + rest,166,74,220000.0,20000.0,9.09
+hibernate orm + rest + работа с базами данных,8,8,240000.0,hibernate orm + rest,66,47,220000.0,20000.0,9.09
+hibernate orm + spring framework + работа с базами данных,8,8,240000.0,hibernate orm + spring framework,336,115,220000.0,20000.0,9.09
+rest + spring framework + работа с базами данных,8,8,240000.0,rest + spring framework,128,64,220000.0,20000.0,9.09
+java + rest + работа в команде,6,5,240000.0,java + rest,166,74,220000.0,20000.0,9.09
+hibernate orm + oracle + postgresql,20,6,230000.0,hibernate orm + postgresql,163,72,212500.0,17500.0,8.24
+apache maven + docker + git,13,7,200000.0,apache maven + git,118,41,182500.0,17500.0,9.59
+apache maven + git + kubernetes,8,7,200000.0,apache maven + git,118,41,182500.0,17500.0,9.59
+hibernate orm + mongodb + postgresql,7,6,230000.0,hibernate orm + postgresql,163,72,212500.0,17500.0,8.24
+git + hibernate orm + spring framework,116,44,200000.0,git + spring framework,357,100,183750.0,16250.0,8.84
+apache maven + git + spring framework,92,36,200000.0,git + spring framework,357,100,183750.0,16250.0,8.84
+git + java se + spring framework,35,9,200000.0,git + spring framework,357,100,183750.0,16250.0,8.84
+docker + git + spring framework,32,12,200000.0,git + spring framework,357,100,183750.0,16250.0,8.84
+git + junit + spring framework,28,11,200000.0,git + spring framework,357,100,183750.0,16250.0,8.84
+git + kotlin + spring framework,20,8,200000.0,git + spring framework,357,100,183750.0,16250.0,8.84
+git + kubernetes + spring framework,15,11,200000.0,git + spring framework,357,100,183750.0,16250.0,8.84
+git + redis + spring framework,12,5,200000.0,git + spring framework,357,100,183750.0,16250.0,8.84
+hibernate orm + java + spring framework,318,111,220000.0,java + spring framework,988,268,205000.0,15000.0,7.32
+hibernate orm + java + postgresql,152,71,215000.0,java + postgresql,460,157,200000.0,15000.0,7.5
+git + hibernate orm + java,126,50,200000.0,git + java,505,141,185000.0,15000.0,8.11
+java + rest + spring framework,123,61,220000.0,java + spring framework,988,268,205000.0,15000.0,7.32
+atlassian jira + java + spring framework,53,20,220000.0,java + spring framework,988,268,205000.0,15000.0,7.32
+git + java + linux,53,17,200000.0,git + java,505,141,185000.0,15000.0,8.11
+java + rabbitmq + spring framework,41,22,220000.0,java + spring framework,988,268,205000.0,15000.0,7.32
+docker + git + java,40,12,200000.0,git + java,505,141,185000.0,15000.0,8.11
+git + java + английский язык,38,9,200000.0,git + java,505,141,185000.0,15000.0,8.11
+atlassian jira + java + sql,36,5,195000.0,java + sql,544,135,180000.0,15000.0,8.33
+git + java + kotlin,36,17,200000.0,git + java,505,141,185000.0,15000.0,8.11
+java + redis + spring framework,36,23,220000.0,java + spring framework,988,268,205000.0,15000.0,7.32
+java + jenkins + spring framework,35,19,220000.0,java + spring framework,988,268,205000.0,15000.0,7.32
+intellij idea + java + spring framework,31,18,220000.0,java + spring framework,988,268,205000.0,15000.0,7.32
+kafka + spring framework + sql,31,8,200000.0,spring framework + sql,356,89,185000.0,15000.0,8.11
+git + java + spring boot,29,12,200000.0,git + java,505,141,185000.0,15000.0,8.11
+hibernate orm + linux + spring framework,28,12,235000.0,hibernate orm + spring framework,336,115,220000.0,15000.0,6.82
+rest + spring framework + sql,28,12,200000.0,spring framework + sql,356,89,185000.0,15000.0,8.11
+angularjs + java + spring framework,27,18,220000.0,java + spring framework,988,268,205000.0,15000.0,7.32
+apache tomcat + hibernate orm + spring framework,19,8,235000.0,hibernate orm + spring framework,336,115,220000.0,15000.0,6.82
+git + java + kubernetes,18,10,200000.0,git + java,505,141,185000.0,15000.0,8.11
+git + java + redis,11,5,200000.0,git + java,505,141,185000.0,15000.0,8.11
+java + junit + postgresql,19,8,213750.0,java + postgresql,460,157,200000.0,13750.0,6.88
+git + junit + postgresql,14,6,213750.0,git + postgresql,205,73,200000.0,13750.0,6.88
+git + java + postgresql,185,70,198675.0,git + java,505,141,185000.0,13675.0,7.39
+git + rest + spring framework,60,20,195000.0,git + spring framework,357,100,183750.0,11250.0,6.12
+git + java + rest,75,24,195000.0,git + java,505,141,185000.0,10000.0,5.41
+java + kafka + spring framework,63,16,215000.0,java + spring framework,988,268,205000.0,10000.0,4.88
+atlassian jira + git + java,42,8,195000.0,git + java,505,141,185000.0,10000.0,5.41
+apache tomcat + java + sql,32,11,190000.0,java + sql,544,135,180000.0,10000.0,5.56
+git + hibernate orm + ооп,30,12,210000.0,git + hibernate orm,139,54,200000.0,10000.0,5.0
+java + postgresql + английский язык,29,10,210000.0,java + postgresql,460,157,200000.0,10000.0,5.0
+docker + git + postgresql,25,12,210000.0,git + postgresql,205,73,200000.0,10000.0,5.0
+hibernate orm + java + oracle,24,6,230000.0,hibernate orm + java,357,130,220000.0,10000.0,4.55
+hibernate orm + java + spring boot,23,12,230000.0,hibernate orm + java,357,130,220000.0,10000.0,4.55
+kubernetes + postgresql + spring framework,23,12,210000.0,postgresql + spring framework,365,120,200000.0,10000.0,5.0
+java + junit + sql,21,8,190000.0,java + sql,544,135,180000.0,10000.0,5.56
+docker + kafka + spring framework,19,6,245000.0,docker + spring framework,101,28,235000.0,10000.0,4.26
+docker + java + mongodb,16,6,255000.0,docker + java,126,32,245000.0,10000.0,4.08
+hibernate orm + mongodb + spring framework,12,6,230000.0,hibernate orm + spring framework,336,115,220000.0,10000.0,4.55
+java ee + rest + soap,8,5,180000.0,rest + soap,37,16,170000.0,10000.0,5.88
+hibernate orm + oracle + rest,7,6,230000.0,hibernate orm + rest,66,47,220000.0,10000.0,4.55
+git + sql + ооп,51,16,187500.0,git + sql,237,62,178800.0,8700.0,4.87
+hibernate orm + postgresql + rest,34,26,220000.0,hibernate orm + postgresql,163,72,212500.0,7500.0,3.53
+java + postgresql + spring boot,32,10,207500.0,java + postgresql,460,157,200000.0,7500.0,3.75
+hibernate orm + postgresql + rabbitmq,28,18,220000.0,hibernate orm + postgresql,163,72,212500.0,7500.0,3.53
+atlassian jira + hibernate orm + postgresql,21,15,220000.0,hibernate orm + postgresql,163,72,212500.0,7500.0,3.53
+hibernate orm + postgresql + redis,21,18,220000.0,hibernate orm + postgresql,163,72,212500.0,7500.0,3.53
+hibernate orm + jenkins + postgresql,20,17,220000.0,hibernate orm + postgresql,163,72,212500.0,7500.0,3.53
+angularjs + hibernate orm + postgresql,19,16,220000.0,hibernate orm + postgresql,163,72,212500.0,7500.0,3.53
+hibernate orm + intellij idea + postgresql,15,15,220000.0,hibernate orm + postgresql,163,72,212500.0,7500.0,3.53
+git + java + junit,39,16,191250.0,git + java,505,141,185000.0,6250.0,3.38
+git + spring boot + spring framework,28,9,190000.0,git + spring framework,357,100,183750.0,6250.0,3.4
+git + linux + spring framework,27,12,190000.0,git + spring framework,357,100,183750.0,6250.0,3.4
+java + soap + spring framework,29,8,210000.0,java + spring framework,988,268,205000.0,5000.0,2.44
+docker + java + kafka,23,7,250000.0,docker + java,126,32,245000.0,5000.0,2.04
+hibernate orm + linux + sql,15,7,225000.0,hibernate orm + sql,97,33,220000.0,5000.0,2.27
+junit + spring framework + sql,12,6,190000.0,spring framework + sql,356,89,185000.0,5000.0,2.7
+hibernate orm + linux + ооп,11,5,245000.0,hibernate orm + ооп,56,24,240000.0,5000.0,2.08
+java + kotlin + английский язык,10,6,225000.0,java + kotlin,176,45,220000.0,5000.0,2.27
+java + spring boot + spring framework,58,20,207500.0,java + spring framework,988,268,205000.0,2500.0,1.22
+postgresql + spring framework + sql,137,48,200000.0,postgresql + spring framework,365,120,200000.0,0.0,0.0
+git + postgresql + sql,77,30,178800.0,git + sql,237,62,178800.0,0.0,0.0
+hibernate orm + java + rest,64,45,220000.0,hibernate orm + java,357,130,220000.0,0.0,0.0
+git + hibernate orm + postgresql,63,30,200000.0,git + postgresql,205,73,200000.0,0.0,0.0
+hibernate orm + rest + spring framework,58,43,220000.0,hibernate orm + spring framework,336,115,220000.0,0.0,0.0
+apache maven + java + postgresql,53,22,200000.0,java + postgresql,460,157,200000.0,0.0,0.0
+apache maven + postgresql + spring framework,52,20,200000.0,postgresql + spring framework,365,120,200000.0,0.0,0.0
+apache maven + git + hibernate orm,46,26,200000.0,git + hibernate orm,139,54,200000.0,0.0,0.0
+git + javascript + sql,35,15,178800.0,git + sql,237,62,178800.0,0.0,0.0
+hibernate orm + java + rabbitmq,32,23,220000.0,hibernate orm + java,357,130,220000.0,0.0,0.0
+postgresql + sql + ооп,31,10,200000.0,postgresql + sql,190,63,200000.0,0.0,0.0
+apache maven + git + postgresql,30,19,200000.0,git + postgresql,205,73,200000.0,0.0,0.0
+atlassian jira + hibernate orm + java,29,16,220000.0,hibernate orm + java,357,130,220000.0,0.0,0.0
+atlassian jira + hibernate orm + spring framework,28,16,220000.0,hibernate orm + spring framework,336,115,220000.0,0.0,0.0
+hibernate orm + rabbitmq + spring framework,28,20,220000.0,hibernate orm + spring framework,336,115,220000.0,0.0,0.0
+hibernate orm + java + jenkins,27,18,220000.0,hibernate orm + java,357,130,220000.0,0.0,0.0
+atlassian jira + java + rest,26,16,220000.0,java + rest,166,74,220000.0,0.0,0.0
+git + linux + postgresql,26,11,200000.0,git + postgresql,205,73,200000.0,0.0,0.0
+hibernate orm + sql + ооп,26,11,220000.0,hibernate orm + sql,97,33,220000.0,0.0,0.0
+html + java + sql,26,8,180000.0,java + sql,544,135,180000.0,0.0,0.0
+hibernate orm + jenkins + spring framework,24,18,220000.0,hibernate orm + spring framework,336,115,220000.0,0.0,0.0
+java + jenkins + rest,24,17,220000.0,java + rest,166,74,220000.0,0.0,0.0
+atlassian jira + rest + spring framework,23,15,220000.0,rest + spring framework,128,64,220000.0,0.0,0.0
+hibernate orm + java + redis,23,18,220000.0,hibernate orm + java,357,130,220000.0,0.0,0.0
+hibernate orm + jenkins + rest,23,16,220000.0,hibernate orm + rest,66,47,220000.0,0.0,0.0
+jenkins + rest + spring framework,23,17,220000.0,rest + spring framework,128,64,220000.0,0.0,0.0
+java + rabbitmq + rest,22,16,220000.0,java + rest,166,74,220000.0,0.0,0.0
+rabbitmq + rest + spring framework,22,16,220000.0,rest + spring framework,128,64,220000.0,0.0,0.0
+angularjs + hibernate orm + java,21,16,220000.0,hibernate orm + java,357,130,220000.0,0.0,0.0
+angularjs + hibernate orm + spring framework,21,16,220000.0,hibernate orm + spring framework,336,115,220000.0,0.0,0.0
+atlassian jira + java + rabbitmq,21,15,220000.0,atlassian jira + java,91,28,220000.0,0.0,0.0
+git + hibernate orm + rest,21,11,200000.0,git + hibernate orm,139,54,200000.0,0.0,0.0
+hibernate orm + redis + spring framework,21,18,220000.0,hibernate orm + spring framework,336,115,220000.0,0.0,0.0
+java + jenkins + redis,21,15,220000.0,java + jenkins,46,20,220000.0,0.0,0.0
+postgresql + rabbitmq + rest,21,16,220000.0,postgresql + rest,60,35,220000.0,0.0,0.0
+hibernate orm + intellij idea + java,20,18,220000.0,hibernate orm + java,357,130,220000.0,0.0,0.0
+hibernate orm + intellij idea + spring framework,20,18,220000.0,hibernate orm + spring framework,336,115,220000.0,0.0,0.0
+hibernate orm + java se + ооп,20,12,240000.0,hibernate orm + ооп,56,24,240000.0,0.0,0.0
+intellij idea + rest + spring framework,20,18,220000.0,rest + spring framework,128,64,220000.0,0.0,0.0
+rabbitmq + redis + spring framework,20,15,220000.0,rabbitmq + spring framework,50,22,220000.0,0.0,0.0
+angularjs + java + rest,19,17,220000.0,java + rest,166,74,220000.0,0.0,0.0
+atlassian jira + java + redis,19,16,220000.0,atlassian jira + java,91,28,220000.0,0.0,0.0
+atlassian jira + redis + spring framework,19,16,220000.0,atlassian jira + spring framework,55,20,220000.0,0.0,0.0
+hibernate orm + jenkins + redis,19,15,220000.0,hibernate orm + jenkins,27,18,220000.0,0.0,0.0
+intellij idea + java + rest,19,18,220000.0,java + rest,166,74,220000.0,0.0,0.0
+jenkins + postgresql + redis,19,15,220000.0,postgresql + redis,32,21,220000.0,0.0,0.0
+jenkins + redis + spring framework,19,15,220000.0,redis + spring framework,40,23,220000.0,0.0,0.0
+postgresql + rabbitmq + redis,19,15,220000.0,postgresql + rabbitmq,47,21,220000.0,0.0,0.0
+redis + rest + spring framework,19,15,220000.0,rest + spring framework,128,64,220000.0,0.0,0.0
+atlassian jira + java + jenkins,18,15,220000.0,atlassian jira + java,91,28,220000.0,0.0,0.0
+atlassian jira + rabbitmq + spring framework,18,15,220000.0,atlassian jira + spring framework,55,20,220000.0,0.0,0.0
+docker + git + kubernetes,18,11,200000.0,docker + kubernetes,52,15,200000.0,0.0,0.0
+git + kotlin + postgresql,18,7,200000.0,git + postgresql,205,73,200000.0,0.0,0.0
+hibernate orm + intellij idea + rest,18,18,220000.0,hibernate orm + rest,66,47,220000.0,0.0,0.0
+java + jdbc + postgresql,18,7,200000.0,java + postgresql,460,157,200000.0,0.0,0.0
+java + rabbitmq + redis,18,15,220000.0,java + rabbitmq,54,27,220000.0,0.0,0.0
+java + redis + rest,18,15,220000.0,java + rest,166,74,220000.0,0.0,0.0
+angularjs + java + jenkins,17,16,220000.0,java + jenkins,46,20,220000.0,0.0,0.0
+angularjs + jenkins + spring framework,17,16,220000.0,jenkins + spring framework,35,19,220000.0,0.0,0.0
+angularjs + rest + spring framework,17,17,220000.0,rest + spring framework,128,64,220000.0,0.0,0.0
+atlassian jira + hibernate orm + jenkins,17,15,220000.0,atlassian jira + hibernate orm,30,16,220000.0,0.0,0.0
+atlassian jira + hibernate orm + rabbitmq,17,15,220000.0,hibernate orm + rabbitmq,33,23,220000.0,0.0,0.0
+atlassian jira + hibernate orm + redis,17,15,220000.0,atlassian jira + hibernate orm,30,16,220000.0,0.0,0.0
+atlassian jira + hibernate orm + rest,17,15,220000.0,hibernate orm + rest,66,47,220000.0,0.0,0.0
+atlassian jira + jenkins + redis,17,15,220000.0,jenkins + redis,21,15,220000.0,0.0,0.0
+atlassian jira + jenkins + rest,17,15,220000.0,atlassian jira + rest,26,16,220000.0,0.0,0.0
+atlassian jira + jenkins + spring framework,17,15,220000.0,atlassian jira + spring framework,55,20,220000.0,0.0,0.0
+atlassian jira + postgresql + rabbitmq,17,15,220000.0,postgresql + rabbitmq,47,21,220000.0,0.0,0.0
+atlassian jira + rabbitmq + rest,17,15,220000.0,atlassian jira + rest,26,16,220000.0,0.0,0.0
+atlassian jira + redis + rest,17,15,220000.0,atlassian jira + rest,26,16,220000.0,0.0,0.0
+hibernate orm + jenkins + rabbitmq,17,15,220000.0,hibernate orm + rabbitmq,33,23,220000.0,0.0,0.0
+hibernate orm + rabbitmq + redis,17,15,220000.0,hibernate orm + rabbitmq,33,23,220000.0,0.0,0.0
+hibernate orm + redis + rest,17,15,220000.0,hibernate orm + rest,66,47,220000.0,0.0,0.0
+java + jenkins + rabbitmq,17,15,220000.0,java + rabbitmq,54,27,220000.0,0.0,0.0
+jenkins + postgresql + rabbitmq,17,15,220000.0,postgresql + rabbitmq,47,21,220000.0,0.0,0.0
+jenkins + postgresql + rest,17,16,220000.0,postgresql + rest,60,35,220000.0,0.0,0.0
+jenkins + rabbitmq + redis,17,15,220000.0,rabbitmq + redis,22,15,220000.0,0.0,0.0
+jenkins + redis + rest,17,15,220000.0,jenkins + rest,24,17,220000.0,0.0,0.0
+angularjs + atlassian jira + java,16,15,220000.0,atlassian jira + java,91,28,220000.0,0.0,0.0
+angularjs + atlassian jira + spring framework,16,15,220000.0,atlassian jira + spring framework,55,20,220000.0,0.0,0.0
+angularjs + hibernate orm + jenkins,16,16,220000.0,hibernate orm + jenkins,27,18,220000.0,0.0,0.0
+angularjs + jenkins + postgresql,16,16,220000.0,jenkins + postgresql,26,17,220000.0,0.0,0.0
+atlassian jira + postgresql + redis,16,15,220000.0,atlassian jira + postgresql,37,17,220000.0,0.0,0.0
+atlassian jira + postgresql + rest,16,15,220000.0,postgresql + rest,60,35,220000.0,0.0,0.0
+docker + kubernetes + postgresql,16,11,200000.0,docker + kubernetes,52,15,200000.0,0.0,0.0
+hibernate orm + rabbitmq + rest,16,15,220000.0,hibernate orm + rest,66,47,220000.0,0.0,0.0
+intellij idea + java + jenkins,16,15,220000.0,java + jenkins,46,20,220000.0,0.0,0.0
+intellij idea + jenkins + postgresql,16,15,220000.0,jenkins + postgresql,26,17,220000.0,0.0,0.0
+intellij idea + jenkins + spring framework,16,15,220000.0,jenkins + spring framework,35,19,220000.0,0.0,0.0
+intellij idea + postgresql + rabbitmq,16,15,220000.0,postgresql + rabbitmq,47,21,220000.0,0.0,0.0
+intellij idea + postgresql + redis,16,15,220000.0,postgresql + redis,32,21,220000.0,0.0,0.0
+intellij idea + postgresql + rest,16,15,220000.0,postgresql + rest,60,35,220000.0,0.0,0.0
+intellij idea + rabbitmq + redis,16,15,220000.0,rabbitmq + redis,22,15,220000.0,0.0,0.0
+intellij idea + rabbitmq + rest,16,15,220000.0,rabbitmq + rest,23,16,220000.0,0.0,0.0
+intellij idea + rabbitmq + spring framework,16,15,220000.0,rabbitmq + spring framework,50,22,220000.0,0.0,0.0
+intellij idea + redis + rest,16,15,220000.0,intellij idea + rest,20,18,220000.0,0.0,0.0
+intellij idea + redis + spring framework,16,15,220000.0,redis + spring framework,40,23,220000.0,0.0,0.0
+postgresql + redis + rest,16,15,220000.0,postgresql + rest,60,35,220000.0,0.0,0.0
+rabbitmq + redis + rest,16,15,220000.0,rabbitmq + rest,23,16,220000.0,0.0,0.0
+angularjs + atlassian jira + hibernate orm,15,15,220000.0,atlassian jira + hibernate orm,30,16,220000.0,0.0,0.0
+angularjs + atlassian jira + intellij idea,15,15,220000.0,angularjs + atlassian jira,16,15,220000.0,0.0,0.0
+angularjs + atlassian jira + jenkins,15,15,220000.0,atlassian jira + jenkins,19,15,220000.0,0.0,0.0
+angularjs + atlassian jira + postgresql,15,15,220000.0,atlassian jira + postgresql,37,17,220000.0,0.0,0.0
+angularjs + atlassian jira + rabbitmq,15,15,220000.0,atlassian jira + rabbitmq,21,15,220000.0,0.0,0.0
+angularjs + atlassian jira + redis,15,15,220000.0,atlassian jira + redis,19,16,220000.0,0.0,0.0
+angularjs + atlassian jira + rest,15,15,220000.0,atlassian jira + rest,26,16,220000.0,0.0,0.0
+angularjs + hibernate orm + intellij idea,15,15,220000.0,angularjs + hibernate orm,21,16,220000.0,0.0,0.0
+angularjs + hibernate orm + rabbitmq,15,15,220000.0,hibernate orm + rabbitmq,33,23,220000.0,0.0,0.0
+angularjs + hibernate orm + redis,15,15,220000.0,hibernate orm + redis,23,18,220000.0,0.0,0.0
+angularjs + hibernate orm + rest,15,15,220000.0,hibernate orm + rest,66,47,220000.0,0.0,0.0
+angularjs + intellij idea + java,15,15,220000.0,angularjs + java,35,19,220000.0,0.0,0.0
+angularjs + intellij idea + jenkins,15,15,220000.0,angularjs + jenkins,17,16,220000.0,0.0,0.0
+angularjs + intellij idea + postgresql,15,15,220000.0,intellij idea + postgresql,21,15,220000.0,0.0,0.0
+angularjs + intellij idea + rabbitmq,15,15,220000.0,intellij idea + rabbitmq,16,15,220000.0,0.0,0.0
+angularjs + intellij idea + redis,15,15,220000.0,intellij idea + redis,16,15,220000.0,0.0,0.0
+angularjs + intellij idea + rest,15,15,220000.0,intellij idea + rest,20,18,220000.0,0.0,0.0
+angularjs + intellij idea + spring framework,15,15,220000.0,intellij idea + spring framework,32,18,220000.0,0.0,0.0
+angularjs + java + rabbitmq,15,15,220000.0,java + rabbitmq,54,27,220000.0,0.0,0.0
+angularjs + java + redis,15,15,220000.0,java + redis,41,24,220000.0,0.0,0.0
+angularjs + jenkins + rabbitmq,15,15,220000.0,angularjs + jenkins,17,16,220000.0,0.0,0.0
+angularjs + jenkins + redis,15,15,220000.0,jenkins + redis,21,15,220000.0,0.0,0.0
+angularjs + jenkins + rest,15,15,220000.0,jenkins + rest,24,17,220000.0,0.0,0.0
+angularjs + postgresql + rabbitmq,15,15,220000.0,postgresql + rabbitmq,47,21,220000.0,0.0,0.0
+angularjs + postgresql + redis,15,15,220000.0,postgresql + redis,32,21,220000.0,0.0,0.0
+angularjs + postgresql + rest,15,15,220000.0,postgresql + rest,60,35,220000.0,0.0,0.0
+angularjs + rabbitmq + redis,15,15,220000.0,rabbitmq + redis,22,15,220000.0,0.0,0.0
+angularjs + rabbitmq + rest,15,15,220000.0,rabbitmq + rest,23,16,220000.0,0.0,0.0
+angularjs + rabbitmq + spring framework,15,15,220000.0,rabbitmq + spring framework,50,22,220000.0,0.0,0.0
+angularjs + redis + rest,15,15,220000.0,angularjs + rest,19,17,220000.0,0.0,0.0
+angularjs + redis + spring framework,15,15,220000.0,redis + spring framework,40,23,220000.0,0.0,0.0
+atlassian jira + hibernate orm + intellij idea,15,15,220000.0,atlassian jira + hibernate orm,30,16,220000.0,0.0,0.0
+atlassian jira + intellij idea + java,15,15,220000.0,atlassian jira + java,91,28,220000.0,0.0,0.0
+atlassian jira + intellij idea + jenkins,15,15,220000.0,atlassian jira + jenkins,19,15,220000.0,0.0,0.0
+atlassian jira + intellij idea + postgresql,15,15,220000.0,atlassian jira + postgresql,37,17,220000.0,0.0,0.0
+atlassian jira + intellij idea + rabbitmq,15,15,220000.0,atlassian jira + rabbitmq,21,15,220000.0,0.0,0.0
+atlassian jira + intellij idea + redis,15,15,220000.0,atlassian jira + redis,19,16,220000.0,0.0,0.0
+atlassian jira + intellij idea + rest,15,15,220000.0,atlassian jira + rest,26,16,220000.0,0.0,0.0
+atlassian jira + intellij idea + spring framework,15,15,220000.0,atlassian jira + spring framework,55,20,220000.0,0.0,0.0
+atlassian jira + jenkins + postgresql,15,15,220000.0,atlassian jira + postgresql,37,17,220000.0,0.0,0.0
+atlassian jira + jenkins + rabbitmq,15,15,220000.0,atlassian jira + rabbitmq,21,15,220000.0,0.0,0.0
+atlassian jira + rabbitmq + redis,15,15,220000.0,rabbitmq + redis,22,15,220000.0,0.0,0.0
+git + java + nosql,15,6,185000.0,git + java,505,141,185000.0,0.0,0.0
+hibernate orm + intellij idea + jenkins,15,15,220000.0,hibernate orm + jenkins,27,18,220000.0,0.0,0.0
+hibernate orm + intellij idea + rabbitmq,15,15,220000.0,hibernate orm + rabbitmq,33,23,220000.0,0.0,0.0
+hibernate orm + intellij idea + redis,15,15,220000.0,hibernate orm + redis,23,18,220000.0,0.0,0.0
+intellij idea + java + rabbitmq,15,15,220000.0,java + rabbitmq,54,27,220000.0,0.0,0.0
+intellij idea + java + redis,15,15,220000.0,java + redis,41,24,220000.0,0.0,0.0
+intellij idea + jenkins + rabbitmq,15,15,220000.0,jenkins + rabbitmq,17,15,220000.0,0.0,0.0
+intellij idea + jenkins + redis,15,15,220000.0,jenkins + redis,21,15,220000.0,0.0,0.0
+intellij idea + jenkins + rest,15,15,220000.0,jenkins + rest,24,17,220000.0,0.0,0.0
+java se + spring framework + базы данных,15,13,240000.0,java se + spring framework,123,32,240000.0,0.0,0.0
+jenkins + rabbitmq + rest,15,15,220000.0,jenkins + rest,24,17,220000.0,0.0,0.0
+jenkins + rabbitmq + spring framework,15,15,220000.0,rabbitmq + spring framework,50,22,220000.0,0.0,0.0
+apache maven + docker + spring framework,14,7,200000.0,apache maven + spring framework,169,49,200000.0,0.0,0.0
+cистемы управления базами данных + java + базы данных,14,14,240000.0,java + базы данных,27,18,240000.0,0.0,0.0
+cистемы управления базами данных + hibernate orm + базы данных,13,13,240000.0,cистемы управления базами данных + базы данных,14,14,240000.0,0.0,0.0
+cистемы управления базами данных + rest + базы данных,13,13,240000.0,rest + базы данных,15,14,240000.0,0.0,0.0
+cистемы управления базами данных + spring framework + базы данных,13,13,240000.0,spring framework + базы данных,18,15,240000.0,0.0,0.0
+git + kubernetes + postgresql,13,10,200000.0,git + postgresql,205,73,200000.0,0.0,0.0
+hibernate orm + java se + базы данных,13,12,240000.0,hibernate orm + java se,49,24,240000.0,0.0,0.0
+java se + java servlets + spring framework,13,9,240000.0,java se + spring framework,123,32,240000.0,0.0,0.0
+cистемы управления базами данных + hibernate orm + java se,12,12,240000.0,hibernate orm + java se,49,24,240000.0,0.0,0.0
+cистемы управления базами данных + hibernate orm + проведение тестирований,12,12,240000.0,cистемы управления базами данных + hibernate orm,13,13,240000.0,0.0,0.0
+cистемы управления базами данных + java + проведение тестирований,12,12,240000.0,cистемы управления базами данных + java,18,14,240000.0,0.0,0.0
+cистемы управления базами данных + java se + rest,12,12,240000.0,java se + rest,28,20,240000.0,0.0,0.0
+cистемы управления базами данных + java se + spring framework,12,12,240000.0,java se + spring framework,123,32,240000.0,0.0,0.0
+cистемы управления базами данных + java se + базы данных,12,12,240000.0,java se + базы данных,18,13,240000.0,0.0,0.0
+cистемы управления базами данных + java se + проведение тестирований,12,12,240000.0,cистемы управления базами данных + java se,13,12,240000.0,0.0,0.0
+cистемы управления базами данных + rest + проведение тестирований,12,12,240000.0,cистемы управления базами данных + rest,13,13,240000.0,0.0,0.0
+cистемы управления базами данных + spring framework + проведение тестирований,12,12,240000.0,cистемы управления базами данных + spring framework,13,13,240000.0,0.0,0.0
+cистемы управления базами данных + базы данных + проведение тестирований,12,12,240000.0,cистемы управления базами данных + базы данных,14,14,240000.0,0.0,0.0
+hibernate orm + java se + проведение тестирований,12,12,240000.0,hibernate orm + java se,49,24,240000.0,0.0,0.0
+hibernate orm + java servlets + ооп,12,8,240000.0,hibernate orm + ооп,56,24,240000.0,0.0,0.0
+hibernate orm + базы данных + проведение тестирований,12,12,240000.0,hibernate orm + базы данных,14,13,240000.0,0.0,0.0
+java + базы данных + проведение тестирований,12,12,240000.0,java + базы данных,27,18,240000.0,0.0,0.0
+java se + rest + базы данных,12,12,240000.0,java se + rest,28,20,240000.0,0.0,0.0
+java se + rest + ооп,12,12,240000.0,java se + ооп,38,18,240000.0,0.0,0.0
+java se + rest + проведение тестирований,12,12,240000.0,java se + rest,28,20,240000.0,0.0,0.0
+java se + spring framework + проведение тестирований,12,12,240000.0,java se + spring framework,123,32,240000.0,0.0,0.0
+java se + базы данных + проведение тестирований,12,12,240000.0,java se + базы данных,18,13,240000.0,0.0,0.0
+rest + базы данных + проведение тестирований,12,12,240000.0,rest + базы данных,15,14,240000.0,0.0,0.0
+spring framework + базы данных + проведение тестирований,12,12,240000.0,spring framework + базы данных,18,15,240000.0,0.0,0.0
+docker + git + hibernate orm,11,7,200000.0,git + hibernate orm,139,54,200000.0,0.0,0.0
+java se + java servlets + ооп,11,8,240000.0,java se + ооп,38,18,240000.0,0.0,0.0
+apache maven + docker + kubernetes,10,7,200000.0,docker + kubernetes,52,15,200000.0,0.0,0.0
+apache maven + kubernetes + spring framework,10,7,200000.0,apache maven + spring framework,169,49,200000.0,0.0,0.0
+java + базы данных + работа с базами данных,10,10,240000.0,java + базы данных,27,18,240000.0,0.0,0.0
+java se + spring framework + работа в команде,10,5,240000.0,java se + spring framework,123,32,240000.0,0.0,0.0
+back-end + java + unit testing,9,9,320000.0,java + unit testing,21,17,320000.0,0.0,0.0
+back-end + spring framework + unit testing,9,9,320000.0,spring framework + unit testing,16,15,320000.0,0.0,0.0
+cистемы управления базами данных + java + работа с базами данных,9,9,240000.0,cистемы управления базами данных + java,18,14,240000.0,0.0,0.0
+cистемы управления базами данных + rest + работа с базами данных,9,9,240000.0,cистемы управления базами данных + rest,13,13,240000.0,0.0,0.0
+cистемы управления базами данных + базы данных + работа с базами данных,9,9,240000.0,cистемы управления базами данных + базы данных,14,14,240000.0,0.0,0.0
+hibernate orm + java se + java servlets,9,8,240000.0,hibernate orm + java se,49,24,240000.0,0.0,0.0
+java se + java servlets + rest,9,8,240000.0,java se + rest,28,20,240000.0,0.0,0.0
+rest + базы данных + работа с базами данных,9,9,240000.0,rest + базы данных,15,14,240000.0,0.0,0.0
+apache maven + docker + hibernate orm,8,7,200000.0,apache maven + hibernate orm,87,36,200000.0,0.0,0.0
+apache maven + docker + postgresql,8,7,200000.0,apache maven + postgresql,56,23,200000.0,0.0,0.0
+apache maven + hibernate orm + kubernetes,8,7,200000.0,apache maven + hibernate orm,87,36,200000.0,0.0,0.0
+apache maven + java se + rest,8,7,240000.0,apache maven + java se,30,9,240000.0,0.0,0.0
+apache maven + kubernetes + postgresql,8,7,200000.0,apache maven + postgresql,56,23,200000.0,0.0,0.0
+cистемы управления базами данных + hibernate orm + java servlets,8,8,240000.0,hibernate orm + java servlets,19,9,240000.0,0.0,0.0
+cистемы управления базами данных + hibernate orm + ооп,8,8,240000.0,hibernate orm + ооп,56,24,240000.0,0.0,0.0
+cистемы управления базами данных + hibernate orm + работа с базами данных,8,8,240000.0,cистемы управления базами данных + hibernate orm,13,13,240000.0,0.0,0.0
+cистемы управления базами данных + java + java servlets,8,8,240000.0,java + java servlets,35,11,240000.0,0.0,0.0
+cистемы управления базами данных + java se + java servlets,8,8,240000.0,java se + java servlets,16,9,240000.0,0.0,0.0
+cистемы управления базами данных + java se + ооп,8,8,240000.0,java se + ооп,38,18,240000.0,0.0,0.0
+cистемы управления базами данных + java se + работа с базами данных,8,8,240000.0,cистемы управления базами данных + java se,13,12,240000.0,0.0,0.0
+cистемы управления базами данных + java servlets + rest,8,8,240000.0,cистемы управления базами данных + rest,13,13,240000.0,0.0,0.0
+cистемы управления базами данных + java servlets + spring framework,8,8,240000.0,java servlets + spring framework,36,10,240000.0,0.0,0.0
+cистемы управления базами данных + java servlets + базы данных,8,8,240000.0,cистемы управления базами данных + базы данных,14,14,240000.0,0.0,0.0
+cистемы управления базами данных + java servlets + ооп,8,8,240000.0,java servlets + ооп,22,8,240000.0,0.0,0.0
+cистемы управления базами данных + java servlets + проведение тестирований,8,8,240000.0,cистемы управления базами данных + проведение тестирований,12,12,240000.0,0.0,0.0
+cистемы управления базами данных + java servlets + работа с базами данных,8,8,240000.0,cистемы управления базами данных + работа с базами данных,9,9,240000.0,0.0,0.0
+cистемы управления базами данных + rest + ооп,8,8,240000.0,rest + ооп,32,19,240000.0,0.0,0.0
+cистемы управления базами данных + spring framework + работа с базами данных,8,8,240000.0,cистемы управления базами данных + spring framework,13,13,240000.0,0.0,0.0
+cистемы управления базами данных + базы данных + ооп,8,8,240000.0,cистемы управления базами данных + базы данных,14,14,240000.0,0.0,0.0
+cистемы управления базами данных + ооп + проведение тестирований,8,8,240000.0,cистемы управления базами данных + проведение тестирований,12,12,240000.0,0.0,0.0
+cистемы управления базами данных + ооп + работа с базами данных,8,8,240000.0,cистемы управления базами данных + ооп,11,8,240000.0,0.0,0.0
+cистемы управления базами данных + проведение тестирований + работа с базами данных,8,8,240000.0,cистемы управления базами данных + проведение тестирований,12,12,240000.0,0.0,0.0
+docker + hibernate orm + kubernetes,8,7,200000.0,docker + kubernetes,52,15,200000.0,0.0,0.0
+git + hibernate orm + kubernetes,8,7,200000.0,git + hibernate orm,139,54,200000.0,0.0,0.0
+hibernate orm + java se + работа с базами данных,8,8,240000.0,hibernate orm + java se,49,24,240000.0,0.0,0.0
+hibernate orm + java servlets + базы данных,8,8,240000.0,hibernate orm + java servlets,19,9,240000.0,0.0,0.0
+hibernate orm + java servlets + проведение тестирований,8,8,240000.0,hibernate orm + java servlets,19,9,240000.0,0.0,0.0
+hibernate orm + java servlets + работа с базами данных,8,8,240000.0,hibernate orm + java servlets,19,9,240000.0,0.0,0.0
+hibernate orm + базы данных + ооп,8,8,240000.0,hibernate orm + ооп,56,24,240000.0,0.0,0.0
+hibernate orm + базы данных + работа с базами данных,8,8,240000.0,hibernate orm + базы данных,14,13,240000.0,0.0,0.0
+hibernate orm + ооп + проведение тестирований,8,8,240000.0,hibernate orm + ооп,56,24,240000.0,0.0,0.0
+hibernate orm + ооп + работа с базами данных,8,8,240000.0,hibernate orm + ооп,56,24,240000.0,0.0,0.0
+hibernate orm + проведение тестирований + работа с базами данных,8,8,240000.0,hibernate orm + проведение тестирований,12,12,240000.0,0.0,0.0
+java + java servlets + базы данных,8,8,240000.0,java + java servlets,35,11,240000.0,0.0,0.0
+java + java servlets + проведение тестирований,8,8,240000.0,java + java servlets,35,11,240000.0,0.0,0.0
+java + java servlets + работа с базами данных,8,8,240000.0,java + java servlets,35,11,240000.0,0.0,0.0
+java + проведение тестирований + работа с базами данных,8,8,240000.0,java + работа с базами данных,17,12,240000.0,0.0,0.0
+java se + java servlets + базы данных,8,8,240000.0,java se + базы данных,18,13,240000.0,0.0,0.0
+java se + java servlets + проведение тестирований,8,8,240000.0,java se + java servlets,16,9,240000.0,0.0,0.0
+java se + java servlets + работа с базами данных,8,8,240000.0,java se + java servlets,16,9,240000.0,0.0,0.0
+java se + rest + работа с базами данных,8,8,240000.0,java se + rest,28,20,240000.0,0.0,0.0
+java se + spring framework + работа с базами данных,8,8,240000.0,java se + spring framework,123,32,240000.0,0.0,0.0
+java se + базы данных + ооп,8,8,240000.0,java se + ооп,38,18,240000.0,0.0,0.0
+java se + базы данных + работа с базами данных,8,8,240000.0,java se + базы данных,18,13,240000.0,0.0,0.0
+java se + ооп + проведение тестирований,8,8,240000.0,java se + ооп,38,18,240000.0,0.0,0.0
+java se + ооп + работа с базами данных,8,8,240000.0,java se + ооп,38,18,240000.0,0.0,0.0
+java se + проведение тестирований + работа с базами данных,8,8,240000.0,java se + проведение тестирований,12,12,240000.0,0.0,0.0
+java servlets + rest + базы данных,8,8,240000.0,rest + базы данных,15,14,240000.0,0.0,0.0
+java servlets + rest + ооп,8,8,240000.0,rest + ооп,32,19,240000.0,0.0,0.0
+java servlets + rest + проведение тестирований,8,8,240000.0,rest + проведение тестирований,12,12,240000.0,0.0,0.0
+java servlets + rest + работа с базами данных,8,8,240000.0,java servlets + rest,11,8,240000.0,0.0,0.0
+java servlets + spring framework + базы данных,8,8,240000.0,java servlets + spring framework,36,10,240000.0,0.0,0.0
+java servlets + spring framework + проведение тестирований,8,8,240000.0,java servlets + spring framework,36,10,240000.0,0.0,0.0
+java servlets + spring framework + работа с базами данных,8,8,240000.0,java servlets + spring framework,36,10,240000.0,0.0,0.0
+java servlets + базы данных + ооп,8,8,240000.0,java servlets + ооп,22,8,240000.0,0.0,0.0
+java servlets + базы данных + проведение тестирований,8,8,240000.0,базы данных + проведение тестирований,12,12,240000.0,0.0,0.0
+java servlets + базы данных + работа с базами данных,8,8,240000.0,базы данных + работа с базами данных,12,10,240000.0,0.0,0.0
+java servlets + ооп + проведение тестирований,8,8,240000.0,java servlets + ооп,22,8,240000.0,0.0,0.0
+java servlets + ооп + работа с базами данных,8,8,240000.0,java servlets + ооп,22,8,240000.0,0.0,0.0
+java servlets + проведение тестирований + работа с базами данных,8,8,240000.0,java servlets + проведение тестирований,8,8,240000.0,0.0,0.0
+rest + базы данных + ооп,8,8,240000.0,rest + ооп,32,19,240000.0,0.0,0.0
+rest + ооп + проведение тестирований,8,8,240000.0,rest + ооп,32,19,240000.0,0.0,0.0
+rest + ооп + работа с базами данных,8,8,240000.0,rest + ооп,32,19,240000.0,0.0,0.0
+rest + проведение тестирований + работа с базами данных,8,8,240000.0,rest + проведение тестирований,12,12,240000.0,0.0,0.0
+spring framework + базы данных + работа с базами данных,8,8,240000.0,spring framework + базы данных,18,15,240000.0,0.0,0.0
+spring framework + проведение тестирований + работа с базами данных,8,8,240000.0,spring framework + проведение тестирований,12,12,240000.0,0.0,0.0
+базы данных + ооп + проведение тестирований,8,8,240000.0,базы данных + проведение тестирований,12,12,240000.0,0.0,0.0
+базы данных + ооп + работа с базами данных,8,8,240000.0,базы данных + работа с базами данных,12,10,240000.0,0.0,0.0
+базы данных + проведение тестирований + работа с базами данных,8,8,240000.0,базы данных + проведение тестирований,12,12,240000.0,0.0,0.0
+ооп + проведение тестирований + работа с базами данных,8,8,240000.0,ооп + проведение тестирований,8,8,240000.0,0.0,0.0
+design patterns + postgresql + spring framework,7,5,200000.0,postgresql + spring framework,365,120,200000.0,0.0,0.0
+java + redis + spring boot,7,5,215000.0,java + spring boot,87,27,215000.0,0.0,0.0
+java + базы данных + работа в команде,7,6,240000.0,java + работа в команде,37,7,240000.0,0.0,0.0
+jms + rabbitmq + spring boot,7,5,350000.0,rabbitmq + spring boot,19,7,350000.0,0.0,0.0
+git + hibernate orm + kotlin,6,5,200000.0,git + hibernate orm,139,54,200000.0,0.0,0.0
+git + postgresql + английский язык,6,5,200000.0,git + postgresql,205,73,200000.0,0.0,0.0
+cистемы управления базами данных + java + работа в команде,5,5,240000.0,java + работа в команде,37,7,240000.0,0.0,0.0
+cистемы управления базами данных + rest + работа в команде,5,5,240000.0,cистемы управления базами данных + rest,13,13,240000.0,0.0,0.0
+cистемы управления базами данных + базы данных + работа в команде,5,5,240000.0,cистемы управления базами данных + базы данных,14,14,240000.0,0.0,0.0
+java se + базы данных + работа в команде,5,5,240000.0,java se + базы данных,18,13,240000.0,0.0,0.0
+rest + базы данных + работа в команде,5,5,240000.0,rest + базы данных,15,14,240000.0,0.0,0.0
+spring framework + базы данных + работа в команде,5,5,240000.0,spring framework + работа в команде,29,5,240000.0,0.0,0.0
+git + java + sql,215,61,178800.0,java + sql,544,135,180000.0,-1200.0,-0.67
+java + javascript + sql,50,21,178800.0,java + sql,544,135,180000.0,-1200.0,-0.67
+java + mysql + spring framework,33,10,202500.0,java + spring framework,988,268,205000.0,-2500.0,-1.22
+apache maven + java + javascript,9,5,170000.0,apache maven + java,195,56,172500.0,-2500.0,-1.45
+git + java + rest api,5,5,182500.0,git + java,505,141,185000.0,-2500.0,-1.35
+apache maven + git + java,110,38,181250.0,git + java,505,141,185000.0,-3750.0,-2.03
+git + maven + spring framework,15,5,180000.0,git + spring framework,357,100,183750.0,-3750.0,-2.04
+apache tomcat + git + sql,20,7,175000.0,git + sql,237,62,178800.0,-3800.0,-2.13
+html + javascript + sql,11,5,175000.0,javascript + sql,58,22,178800.0,-3800.0,-2.13
+git + spring framework + sql,141,43,178800.0,git + spring framework,357,100,183750.0,-4950.0,-2.69
+git + javascript + spring framework,31,18,178800.0,git + spring framework,357,100,183750.0,-4950.0,-2.69
+java + postgresql + spring framework,340,118,200000.0,java + spring framework,988,268,205000.0,-5000.0,-2.44
+apache maven + java + spring framework,160,46,200000.0,java + spring framework,988,268,205000.0,-5000.0,-2.44
+java + spring framework + ооп,124,35,200000.0,java + spring framework,988,268,205000.0,-5000.0,-2.44
+java + spring framework + английский язык,73,14,200000.0,java + spring framework,988,268,205000.0,-5000.0,-2.44
+java + kubernetes + spring framework,55,15,200000.0,java + spring framework,988,268,205000.0,-5000.0,-2.44
+java + linux + spring framework,49,16,200000.0,java + spring framework,988,268,205000.0,-5000.0,-2.44
+linux + spring framework + sql,25,9,180000.0,spring framework + sql,356,89,185000.0,-5000.0,-2.7
+docker + java + spring boot,21,8,240000.0,docker + java,126,32,245000.0,-5000.0,-2.04
+docker + spring boot + spring framework,18,7,230000.0,docker + spring framework,101,28,235000.0,-5000.0,-2.13
+git + rest + soap,18,7,190000.0,git + rest,81,28,195000.0,-5000.0,-2.56
+java + kafka + spring boot,17,5,215000.0,java + kafka,89,21,220000.0,-5000.0,-2.27
+git + java + javascript,48,20,178800.0,git + java,505,141,185000.0,-6200.0,-3.35
+javascript + spring framework + sql,26,13,178800.0,spring framework + sql,356,89,185000.0,-6200.0,-3.35
+java + kotlin + sql,48,6,172500.0,java + sql,544,135,180000.0,-7500.0,-4.17
+hibernate orm + java + linux,31,14,212500.0,hibernate orm + java,357,130,220000.0,-7500.0,-3.41
+git + spring framework + ооп,71,17,175000.0,git + spring framework,357,100,183750.0,-8750.0,-4.76
+java + oracle + postgresql,44,12,191250.0,java + postgresql,460,157,200000.0,-8750.0,-4.37
+apache tomcat + git + spring framework,17,7,175000.0,git + spring framework,357,100,183750.0,-8750.0,-4.76
+git + postgresql + spring framework,140,50,190000.0,postgresql + spring framework,365,120,200000.0,-10000.0,-5.0
+apache tomcat + git + java,30,9,175000.0,git + java,505,141,185000.0,-10000.0,-5.41
+postgresql + spring boot + spring framework,27,5,190000.0,postgresql + spring framework,365,120,200000.0,-10000.0,-5.0
+git + java + soap,21,6,175000.0,git + java,505,141,185000.0,-10000.0,-5.41
+rest + soap + spring framework,20,8,210000.0,rest + spring framework,128,64,220000.0,-10000.0,-4.55
+git + java + java se,43,10,173750.0,git + java,505,141,185000.0,-11250.0,-6.08
+apache maven + hibernate orm + postgresql,35,16,200000.0,hibernate orm + postgresql,163,72,212500.0,-12500.0,-5.88
+hibernate orm + kubernetes + postgresql,7,7,200000.0,hibernate orm + postgresql,163,72,212500.0,-12500.0,-5.88
+java + junit + spring framework,46,12,191250.0,java + spring framework,988,268,205000.0,-13750.0,-6.71
+apache maven + postgresql + sql,15,8,186250.0,postgresql + sql,190,63,200000.0,-13750.0,-6.87
+apache maven + git + sql,47,13,165000.0,git + sql,237,62,178800.0,-13800.0,-7.72
+java + spring boot + sql,19,5,165000.0,java + sql,544,135,180000.0,-15000.0,-8.33
+java + junit + spring boot,10,5,200000.0,java + spring boot,87,27,215000.0,-15000.0,-6.98
+java + sql + unit testing,7,5,165000.0,java + sql,544,135,180000.0,-15000.0,-8.33
+java + spring framework + sql,335,88,187500.0,java + spring framework,988,268,205000.0,-17500.0,-8.54
+jdbc + postgresql + spring framework,13,5,182500.0,postgresql + spring framework,365,120,200000.0,-17500.0,-8.75
+html + javascript + postgresql,9,5,160000.0,javascript + postgresql,46,21,178800.0,-18800.0,-10.51
+apache maven + hibernate orm + java,81,33,200000.0,hibernate orm + java,357,130,220000.0,-20000.0,-9.09
+apache maven + hibernate orm + spring framework,78,31,200000.0,hibernate orm + spring framework,336,115,220000.0,-20000.0,-9.09
+java se + postgresql + sql,41,7,180000.0,postgresql + sql,190,63,200000.0,-20000.0,-10.0
+apache tomcat + java + spring framework,33,14,185000.0,java + spring framework,988,268,205000.0,-20000.0,-9.76
+apache maven + java + ооп,20,9,140000.0,java + ооп,202,63,160000.0,-20000.0,-12.5
+agile project management + java + spring framework,15,5,185000.0,java + spring framework,988,268,205000.0,-20000.0,-9.76
+hibernate orm + java + английский язык,15,5,200000.0,hibernate orm + java,357,130,220000.0,-20000.0,-9.09
+hibernate orm + java + mongodb,13,7,200000.0,hibernate orm + java,357,130,220000.0,-20000.0,-9.09
+hibernate orm + rest + sql,12,9,200000.0,hibernate orm + sql,97,33,220000.0,-20000.0,-9.09
+hibernate orm + rest + soap,10,7,200000.0,hibernate orm + rest,66,47,220000.0,-20000.0,-9.09
+hibernate orm + java + kubernetes,8,7,200000.0,hibernate orm + java,357,130,220000.0,-20000.0,-9.09
+hibernate orm + kubernetes + spring framework,7,7,200000.0,hibernate orm + spring framework,336,115,220000.0,-20000.0,-9.09
+spring framework + sql + unit testing,5,5,165000.0,spring framework + sql,356,89,185000.0,-20000.0,-10.81
+java + javascript + postgresql,39,20,178800.0,java + postgresql,460,157,200000.0,-21200.0,-10.6
+javascript + postgresql + sql,30,17,178800.0,postgresql + sql,190,63,200000.0,-21200.0,-10.6
+git + javascript + postgresql,29,17,178800.0,git + postgresql,205,73,200000.0,-21200.0,-10.6
+javascript + postgresql + spring framework,25,16,178800.0,postgresql + spring framework,365,120,200000.0,-21200.0,-10.6
+git + java + spring framework,326,93,182500.0,java + spring framework,988,268,205000.0,-22500.0,-10.98
+spring framework + sql + ооп,59,16,162500.0,spring framework + sql,356,89,185000.0,-22500.0,-12.16
+java + jdbc + spring framework,36,7,182500.0,java + spring framework,988,268,205000.0,-22500.0,-10.98
+java + jpa + sql,16,6,157500.0,java + sql,544,135,180000.0,-22500.0,-12.5
+git + hibernate orm + spring boot,12,6,177500.0,git + hibernate orm,139,54,200000.0,-22500.0,-11.25
+apache maven + java + mysql,10,7,150000.0,apache maven + java,195,56,172500.0,-22500.0,-13.04
+html + java + javascript,27,8,155000.0,java + javascript,109,40,178800.0,-23800.0,-13.31
+git + java + ооп,96,28,160750.0,git + java,505,141,185000.0,-24250.0,-13.11
+java + java ee + spring framework,101,23,180000.0,java + spring framework,988,268,205000.0,-25000.0,-12.2
+java + javascript + spring framework,50,21,178800.0,java + spring framework,988,268,205000.0,-26200.0,-12.78
+java + linux + rest,14,10,192500.0,java + rest,166,74,220000.0,-27500.0,-12.5
+java + sql + ооп,91,23,150000.0,java + sql,544,135,180000.0,-30000.0,-16.67
+git + linux + ооп,17,8,120000.0,git + ооп,108,30,150000.0,-30000.0,-20.0
+apache maven + git + rest,15,8,152500.0,apache maven + git,118,41,182500.0,-30000.0,-16.44
+apache maven + hibernate orm + mysql,8,5,170000.0,apache maven + hibernate orm,87,36,200000.0,-30000.0,-15.0
+git + java se + sql,26,5,147500.0,git + sql,237,62,178800.0,-31300.0,-17.51
+java + java se + sql,65,9,147500.0,java + sql,544,135,180000.0,-32500.0,-18.06
+hibernate orm + java + soap,11,6,187500.0,hibernate orm + java,357,130,220000.0,-32500.0,-14.77
+docker + kubernetes + spring framework,44,14,200000.0,docker + spring framework,101,28,235000.0,-35000.0,-14.89
+git + java + xml,29,5,150000.0,git + java,505,141,185000.0,-35000.0,-18.92
+git + java + mongodb,23,5,150000.0,git + java,505,141,185000.0,-35000.0,-18.92
+hibernate orm + javascript + jpa,5,5,115000.0,hibernate orm + javascript,26,8,150000.0,-35000.0,-23.33
+java ee + postgresql + spring framework,29,10,160000.0,postgresql + spring framework,365,120,200000.0,-40000.0,-20.0
+git + html + java,14,6,145000.0,git + java,505,141,185000.0,-40000.0,-21.62
+html + java + postgresql,14,7,160000.0,java + postgresql,460,157,200000.0,-40000.0,-20.0
+hibernate orm + java se + soap,6,5,200000.0,hibernate orm + java se,49,24,240000.0,-40000.0,-16.67
+apache maven + apache tomcat + java,15,5,130000.0,apache maven + java,195,56,172500.0,-42500.0,-24.64
+docker + java + kubernetes,51,14,200000.0,docker + java,126,32,245000.0,-45000.0,-18.37
+java + nosql + spring framework,37,8,160000.0,java + spring framework,988,268,205000.0,-45000.0,-21.95
+apache maven + git + ооп,20,9,135000.0,apache maven + git,118,41,182500.0,-47500.0,-26.03
+java + postgresql + ооп,53,19,150000.0,java + postgresql,460,157,200000.0,-50000.0,-25.0
+postgresql + spring framework + ооп,41,13,150000.0,postgresql + spring framework,365,120,200000.0,-50000.0,-25.0
+git + java + kafka,27,5,135000.0,git + java,505,141,185000.0,-50000.0,-27.03
+hibernate orm + java + mysql,25,9,170000.0,hibernate orm + java,357,130,220000.0,-50000.0,-22.73
+apache maven + java + sql,67,16,127500.0,java + sql,544,135,180000.0,-52500.0,-29.17
+git + hibernate orm + linux,20,9,145000.0,git + hibernate orm,139,54,200000.0,-55000.0,-27.5
+java + rest + spring boot,14,5,165000.0,java + rest,166,74,220000.0,-55000.0,-25.0
+rest + spring boot + spring framework,13,5,165000.0,rest + spring framework,128,64,220000.0,-55000.0,-25.0
+mysql + spring framework + sql,11,5,130000.0,spring framework + sql,356,89,185000.0,-55000.0,-29.73
+java + java se + postgresql,57,14,143750.0,java + postgresql,460,157,200000.0,-56250.0,-28.12
+git + java se + postgresql,21,6,143750.0,git + postgresql,205,73,200000.0,-56250.0,-28.12
+java se + postgresql + spring framework,48,9,140000.0,postgresql + spring framework,365,120,200000.0,-60000.0,-30.0
+git + java + java ee,45,9,125000.0,git + java,505,141,185000.0,-60000.0,-32.43
+kotlin + postgresql + английский язык,6,5,220000.0,kotlin + postgresql,59,11,280000.0,-60000.0,-21.43
+hibernate orm + java ee + spring framework,49,10,157500.0,hibernate orm + spring framework,336,115,220000.0,-62500.0,-28.41
+hibernate orm + java + java ee,48,10,157500.0,hibernate orm + java,357,130,220000.0,-62500.0,-28.41
+java + javascript + jpa,5,5,115000.0,java + javascript,109,40,178800.0,-63800.0,-35.68
+apache maven + spring framework + sql,54,15,120000.0,spring framework + sql,356,89,185000.0,-65000.0,-35.14
+java + rest + soap,34,14,155000.0,java + rest,166,74,220000.0,-65000.0,-29.55
+git + postgresql + ооп,32,11,135000.0,git + postgresql,205,73,200000.0,-65000.0,-32.5
+apache maven + spring framework + ооп,14,7,135000.0,apache maven + spring framework,169,49,200000.0,-65000.0,-32.5
+java + java ee + postgresql,35,14,132500.0,java + postgresql,460,157,200000.0,-67500.0,-33.75
+hibernate orm + java + javascript,25,8,150000.0,hibernate orm + java,357,130,220000.0,-70000.0,-31.82
+apache maven + apache tomcat + spring framework,14,5,130000.0,apache maven + spring framework,169,49,200000.0,-70000.0,-35.0
+java + mysql + sql,15,7,107500.0,java + sql,544,135,180000.0,-72500.0,-40.28
+html + java + spring framework,19,5,130000.0,java + spring framework,988,268,205000.0,-75000.0,-36.59
+git + java ee + postgresql,18,5,125000.0,git + postgresql,205,73,200000.0,-75000.0,-37.5
+git + linux + rest,11,8,120000.0,git + rest,81,28,195000.0,-75000.0,-38.46
+git + hibernate orm + junit,12,6,122500.0,git + hibernate orm,139,54,200000.0,-77500.0,-38.75
+hibernate orm + java + nosql,7,5,140000.0,hibernate orm + java,357,130,220000.0,-80000.0,-36.36
+hibernate orm + nosql + spring framework,7,5,140000.0,hibernate orm + spring framework,336,115,220000.0,-80000.0,-36.36
+apache maven + hibernate orm + ооп,9,6,117500.0,apache maven + hibernate orm,87,36,200000.0,-82500.0,-41.25
+git + java ee + spring framework,37,8,97500.0,git + spring framework,357,100,183750.0,-86250.0,-46.94
+git + java + jpa,11,5,95000.0,git + java,505,141,185000.0,-90000.0,-48.65
+apache maven + hibernate orm + sql,19,8,127500.0,hibernate orm + sql,97,33,220000.0,-92500.0,-42.05
+hibernate orm + java + junit,18,7,125000.0,hibernate orm + java,357,130,220000.0,-95000.0,-43.18
+java + jpa + spring framework,27,8,107500.0,java + spring framework,988,268,205000.0,-97500.0,-47.56
+hibernate orm + java + jpa,22,8,122500.0,hibernate orm + java,357,130,220000.0,-97500.0,-44.32
+java + sql + xml,32,7,80000.0,java + sql,544,135,180000.0,-100000.0,-55.56
+apache maven + java + linux,16,5,70000.0,apache maven + java,195,56,172500.0,-102500.0,-59.42
+hibernate orm + jpa + spring framework,20,7,115000.0,hibernate orm + spring framework,336,115,220000.0,-105000.0,-47.73
+java + spring framework + xml,21,7,80000.0,java + spring framework,988,268,205000.0,-125000.0,-60.98
+hibernate orm + junit + spring framework,17,5,95000.0,hibernate orm + spring framework,336,115,220000.0,-125000.0,-56.82
+java + java ee + rest,17,5,95000.0,java + rest,166,74,220000.0,-125000.0,-56.82
+java + linux + mysql,10,5,70000.0,java + linux,110,28,200000.0,-130000.0,-65.0

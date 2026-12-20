@@ -1,0 +1,91 @@
+﻿area,k,skills,count,pct
+Москва,1,java,697,75.51
+Москва,1,spring framework,447,48.43
+Москва,1,sql,278,30.12
+Москва,1,git,265,28.71
+Москва,1,postgresql,229,24.81
+Москва,1,hibernate orm,150,16.25
+Москва,1,apache maven,105,11.38
+Москва,1,java se,78,8.45
+Москва,1,kotlin,77,8.34
+Москва,1,ооп,76,8.23
+Москва,2,java + spring framework,428,46.37
+Москва,2,java + sql,257,27.84
+Москва,2,git + java,242,26.22
+Москва,2,java + postgresql,211,22.86
+Москва,2,git + spring framework,167,18.09
+Москва,2,spring framework + sql,163,17.66
+Москва,2,postgresql + spring framework,145,15.71
+Москва,2,hibernate orm + java,141,15.28
+Москва,2,hibernate orm + spring framework,127,13.76
+Москва,2,git + sql,121,13.11
+Москва,3,git + java + spring framework,155,16.79
+Москва,3,java + spring framework + sql,155,16.79
+Москва,3,java + postgresql + spring framework,135,14.63
+Москва,3,hibernate orm + java + spring framework,119,12.89
+Москва,3,git + java + sql,111,12.03
+Москва,3,git + java + postgresql,97,10.51
+Москва,3,apache maven + java + spring framework,88,9.53
+Москва,3,java + postgresql + sql,77,8.34
+Москва,3,git + spring framework + sql,71,7.69
+Москва,3,git + postgresql + spring framework,66,7.15
+Санкт-Петербург,1,java,279,73.23
+Санкт-Петербург,1,spring framework,172,45.14
+Санкт-Петербург,1,sql,97,25.46
+Санкт-Петербург,1,postgresql,85,22.31
+Санкт-Петербург,1,git,84,22.05
+Санкт-Петербург,1,hibernate orm,68,17.85
+Санкт-Петербург,1,kotlin,39,10.24
+Санкт-Петербург,1,английский язык,34,8.92
+Санкт-Петербург,1,java se,33,8.66
+Санкт-Петербург,1,apache maven,30,7.87
+Санкт-Петербург,2,java + spring framework,165,43.31
+Санкт-Петербург,2,java + sql,84,22.05
+Санкт-Петербург,2,git + java,79,20.73
+Санкт-Петербург,2,java + postgresql,78,20.47
+Санкт-Петербург,2,hibernate orm + java,65,17.06
+Санкт-Петербург,2,postgresql + spring framework,61,16.01
+Санкт-Петербург,2,hibernate orm + spring framework,60,15.75
+Санкт-Петербург,2,git + spring framework,53,13.91
+Санкт-Петербург,2,spring framework + sql,53,13.91
+Санкт-Петербург,2,java + kotlin,37,9.71
+Санкт-Петербург,3,hibernate orm + java + spring framework,58,15.22
+Санкт-Петербург,3,java + postgresql + spring framework,57,14.96
+Санкт-Петербург,3,java + spring framework + sql,51,13.39
+Санкт-Петербург,3,git + java + spring framework,50,13.12
+Санкт-Петербург,3,hibernate orm + java + postgresql,30,7.87
+Санкт-Петербург,3,git + java + sql,27,7.09
+Санкт-Петербург,3,hibernate orm + postgresql + spring framework,27,7.09
+Санкт-Петербург,3,java + postgresql + sql,26,6.82
+Санкт-Петербург,3,git + java + postgresql,25,6.56
+Санкт-Петербург,3,postgresql + spring framework + sql,23,6.04
+Новосибирск,1,java,79,63.2
+Новосибирск,1,spring framework,53,42.4
+Новосибирск,1,git,32,25.6
+Новосибирск,1,sql,30,24.0
+Новосибирск,1,postgresql,28,22.4
+Новосибирск,1,hibernate orm,24,19.2
+Новосибирск,1,ооп,14,11.2
+Новосибирск,1,apache maven,13,10.4
+Новосибирск,1,rest,10,8.0
+Новосибирск,1,английский язык,10,8.0
+Новосибирск,2,java + spring framework,47,37.6
+Новосибирск,2,git + java,28,22.4
+Новосибирск,2,java + sql,24,19.2
+Новосибирск,2,git + spring framework,23,18.4
+Новосибирск,2,hibernate orm + spring framework,23,18.4
+Новосибирск,2,spring framework + sql,23,18.4
+Новосибирск,2,java + postgresql,22,17.6
+Новосибирск,2,postgresql + spring framework,22,17.6
+Новосибирск,2,hibernate orm + java,21,16.8
+Новосибирск,2,git + postgresql,16,12.8
+Новосибирск,3,git + java + spring framework,20,16.0
+Новосибирск,3,hibernate orm + java + spring framework,20,16.0
+Новосибирск,3,java + spring framework + sql,20,16.0
+Новосибирск,3,java + postgresql + spring framework,17,13.6
+Новосибирск,3,git + java + postgresql,13,10.4
+Новосибирск,3,java + postgresql + sql,12,9.6
+Новосибирск,3,git + hibernate orm + spring framework,11,8.8
+Новосибирск,3,git + java + sql,11,8.8
+Новосибирск,3,git + postgresql + spring framework,11,8.8
+Новосибирск,3,postgresql + spring framework + sql,11,8.8

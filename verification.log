@@ -1,0 +1,14 @@
+identical keys and counts: 68458 4d6febdab42424b2292e0f87726a2cfc94b085ab36b3d6d8b95f2e241ce25c23
+identical ID sets 2078 substring 2092
+postgresql;ооп 20 employers 18 Counter({'От 1 года до 3 лет': 10, 'От 3 до 6 лет': 5, 'Более 6 лет': 3, 'Нет опыта': 2})
+postgresql 162 employers 94 Counter({'От 1 года до 3 лет': 66, 'От 3 до 6 лет': 65, 'Более 6 лет': 27, 'Нет опыта': 4})
+java;sql;ооп 23 employers 21 Counter({'От 1 года до 3 лет': 13, 'От 3 до 6 лет': 4, 'Более 6 лет': 3, 'Нет опыта': 3})
+java;sql 135 employers 95 Counter({'От 1 года до 3 лет': 63, 'От 3 до 6 лет': 53, 'Более 6 лет': 10, 'Нет опыта': 9})
+java;jms 8 employers 4 Counter({'От 1 года до 3 лет': 8})
+linux;mysql 5 employers 3 Counter({'От 1 года до 3 лет': 2, 'Более 6 лет': 2, 'Нет опыта': 1})
+java ee;spring framework;sql 5 employers 3 Counter({'Более 6 лет': 3, 'От 1 года до 3 лет': 2})
+java;linux;mysql 5 employers 3 Counter({'От 1 года до 3 лет': 2, 'Более 6 лет': 2, 'Нет опыта': 1})
+2 5 330 java + jms 150000.0 linux + mysql -130000.0
+2 20 64 docker + postgresql 62500.0 postgresql + ооп -57500.0
+3 5 702 java ee + spring framework + sql 240000.0 java + linux + mysql -130000.0
+3 20 59 docker + java + postgresql 61250.0 java + sql + ооп -30000.0

@@ -1,0 +1,693 @@
+﻿skill1,count
+java,1579
+spring framework,1038
+sql,597
+git,557
+postgresql,500
+hibernate orm,378
+ооп,217
+apache maven,205
+java se,204
+kotlin,184
+rest,178
+java ee,154
+английский язык,151
+docker,132
+linux,124
+javascript,120
+kafka,99
+atlassian jira,98
+spring boot,93
+oracle,76
+junit,75
+mongodb,73
+kubernetes,70
+spring,69
+mysql,65
+nosql,65
+rabbitmq,63
+apache tomcat,55
+html,54
+jdbc,54
+soap,50
+xml,49
+jenkins,47
+redis,46
+python,44
+java servlets,42
+scrum,41
+работа в команде,41
+intellij idea,38
+angularjs,35
+hibernate,35
+css,34
+java core,34
+jpa,33
+ms sql,32
+ci/cd,31
+базы данных,31
+agile project management,29
+gradle,29
+aws,28
+c#,28
+apache kafka,27
+elasticsearch,27
+scala,26
+http,25
+java 8,25
+maven,24
+oracle pl/sql,23
+rest api,23
+svn,23
+cassandra,22
+unit testing,22
+java 11,20
+microservices,20
+android,19
+c++,19
+jquery,19
+работа с базами данных,19
+backend,18
+cистемы управления базами данных,18
+spark,18
+jms,17
+gitflow,16
+node.js,16
+openshift,16
+субд,16
+gitlab,14
+проведение тестирований,14
+управление проектами,14
+api,13
+design patterns,13
+hadoop,13
+json api,13
+jsp,13
+agile,12
+atlassian confluence,12
+тестирование,12
+jira,11
+orm,11
+qa,11
+база данных: oracle,11
+инженерные практики,11
+android sdk,10
+back-end,10
+clickhouse,10
+eclipse,10
+machine learning,10
+mvc,10
+nginx,10
+activemq,9
+go,9
+groovy,9
+postgres,9
+software development,9
+teamcity,9
+testng,9
+confluence,8
+delphi,8
+graphql,8
+hazelcast,8
+saas,8
+selenide,8
+springboot,8
+teamleading,8
+разработка по,8
+computer vision,7
+concurrency,7
+ejb,7
+html5,7
+java script,7
+multithread programming,7
+spring data,7
+uml,7
+unix,7
+wildfly,7
+микросервисы,7
+удаленная работа,7
+angular,6
+big data,6
+c/c++,6
+cucumber,6
+datadog,6
+graylog,6
+j2ee,6
+javaee,6
+kibana,6
+mariadb,6
+mockito,6
+php,6
+react.js,6
+rxjava,6
+selenium,6
+spring cloud,6
+spring web mvc,6
+typescript,6
+web application development,6
+xml/xslt,6
+паттерны проектирования,6
+управление разработкой,6
+azure,5
+camel,5
+databases,5
+devops,5
+jboss,5
+jsf,5
+json,5
+liquibase,5
+react,5
+soa,5
+solid,5
+spring mvc,5
+tomcat,5
+разработка технических заданий,5
+распределенные системы,5
+тестирование пользовательского интерфейса,5
+ajax,4
+allure,4
+apache ignite,4
+collections,4
+core,4
+core java,4
+golang,4
+grpc,4
+ibm websphere application server,4
+jetty,4
+jvm,4
+oop,4
+sip,4
+spring security,4
+swagger,4
+tcp/ip,4
+test case,4
+websocket,4
+автоматизация тестирования,4
+алгоритмы и структуры данных,4
+анализ данных,4
+лидерство,4
+микросервисная архитектура,4
+оптимизация кода,4
+ориентация на результат,4
+планирование карьеры,4
+системный анализ,4
+функциональное тестирование,4
+.net framework,3
+agile/scrum/xp,3
+amazon web services,3
+amq/rabbit,3
+apache camel,3
+apache solr,3
+apache spark,3
+"atlassian jira, confluence, bitbucket",3
+backbone,3
+bdd,3
+centos,3
+comet,3
+couchbase,3
+data,3
+dropwizard framework,3
+elastic search,3
+elk,3
+etl,3
+glassfish,3
+grafana,3
+graphana,3
+gwt,3
+hbase,3
+highload,3
+jax-ws/rs,3
+k8s,3
+kanban,3
+ktor,3
+"linux (centos, debian)",3
+"messaging (kafka, activemq)",3
+multithreading,3
+oracle db,3
+prometheus,3
+reactjs,3
+redux,3
+retail,3
+rtmp,3
+sbercrypt,3
+sbersign,3
+security,3
+selenium ide,3
+soap api,3
+soap webservices,3
+solr,3
+swagger (openapi),3
+swing,3
+tdd/ddt,3
+udp,3
+unit-тесты,3
+webrtc,3
+zabbix,3
+автоматизация,3
+администрирование серверов linux,3
+банковское по,3
+грамотность,3
+код-ревью,3
+обучение и развитие,3
+разработка нового продукта,3
+сэд,3
+управление временем,3
+управление командой,3
+*nix,2
+actuator,2
+agile methodologies,2
+ansible,2
+aop,2
+apache cassandra,2
+apache cxf,2
+apache http server,2
+apache nifi,2
+apache.kafka,2
+appium,2
+bamboo,2
+bash,2
+beans,2
+bitbucket,2
+blockchain,2
+bootstrap,2
+bpmn,2
+business english,2
+camunda bpm,2
+ci,2
+code review,2
+codepipeline,2
+cognito,2
+consul,2
+cuba platform,2
+dbc,2
+dwh,2
+english - b1,2
+englsh,2
+entity framework,2
+express,2
+gherkin,2
+glue,2
+google app engine,2
+google cloud spanner,2
+gradle/maven,2
+haproxy,2
+hive,2
+html/css,2
+hybris,2
+ibm mq,2
+influxdb,2
+ioc,2
+java 8+,2
+java se 6+,2
+java servlet,2
+java8,2
+javafx,2
+jmeter,2
+jmx,2
+jooq library,2
+jpql,2
+kinesis,2
+kong api gateway,2
+kuberneties,2
+lamda,2
+lucene,2
+"maven,",2
+microservice architecture,2
+mq,2
+ms sql server,2
+multi-threading,2
+"mvc,",2
+mybatis,2
+nexus,2
+object oriented,2
+okta,2
+open text,2
+pl/sql,2
+play framework,2
+postman,2
+qa automation,2
+quarkus,2
+quicksight,2
+react js,2
+reactive streams,2
+reactor,2
+redshift,2
+rest assured,2
+room,2
+soap/rest,2
+spa,2
+sping,2
+spotfire,2
+spring boot 1.5+,2
+spring boot 2,2
+spring core,2
+sqs,2
+sso,2
+stress and perfomance testing,2
+team lead,2
+tx,2
+ubuntu,2
+vert.x,2
+vue,2
+webreports,2
+xpath,2
+youtrack,2
+zookeeper,2
+аналитическое мышление,2
+банковскийопыт,2
+дбо,2
+знание rest архитектуры,2
+информационные технологии,2
+коммуникабельность,2
+математическая статистика,2
+математическое программирование,2
+многозадачность,2
+модульное тестирование,2
+обучение,2
+организаторские навыки,2
+организационное проектирование,2
+преподаватель,2
+проектный менеджмент,2
+работа с большим объемом информации,2
+разговорный английский,2
+разработка микросервисов,2
+регресcионное тестирование,2
+рефакторинг кода,2
+руководство командой разработчиков,2
+системная интеграция,2
+стрессоустойчивость,2
+тест-кейсы,2
+умение планировать,2
+электронный документооборот,2
+яндекс clickhouse,2
+.net,1
+.net wpf,1
+abby,1
+adobe photoshop,1
+ai,1
+akka,1
+algorithms,1
+amazon,1
+amqp,1
+analytical skills,1
+android studio,1
+angular 2,1
+angular js,1
+apache,1
+apache hbase,1
+apache sorl,1
+apachemq,1
+asynchronous i/o,1
+awt,1
+bigdata,1
+boot,1
+business correspondence,1
+calypso,1
+camunda,1
+camundabpm,1
+ceylon,1
+clojurescript,1
+cloud,1
+cmdb,1
+css html,1
+cypress,1
+cytoscape.js,1
+dagger,1
+dart,1
+data binding,1
+data engineering,1
+debian,1
+debugging skills,1
+distributed systems,1
+django framework,1
+docker swarm,1
+docker-compose,1
+docker/kubernetes,1
+dremio,1
+driving licence b,1
+e2e,1
+ec2,1
+eclipse modeling framework,1
+eclipse plugin development,1
+eclipse sirius,1
+elastic,1
+electron,1
+english,1
+enterprise javabeans,1
+erlang,1
+exposed,1
+ext js,1
+extjs,1
+ffmpeg,1
+firebirdsql,1
+flink,1
+flume,1
+flutter,1
+flyway,1
+framework,1
+gamedev,1
+git flow,1
+gitlab ci,1
+graphite,1
+greenplum,1
+gtfs,1
+gwt/gxt,1
+gxt,1
+hibermate,1
+high load,1
+highload systems,1
+hl7,1
+hls,1
+htpp,1
+https,1
+ibm filenet,1
+ibm websphere,1
+infinispan,1
+io,1
+iot,1
+iquery,1
+itil,1
+itsm,1
+jaeger-client,1
+jakarta ee,1
+"jakarta ee, wildfly, kanban, gradle, linuх, mq, kubernetes.",1
+janusgraph,1
+jasmine,1
+java 8 / 11,1
+java 8-11,1
+java 8/11,1
+java concurrency,1
+java core (8),1
+java database,1
+java enterprise,1
+java frameworks,1
+java fx,1
+java nio,1
+java persistence api,1
+java se/ee,1
+java spring,1
+java не ниже 8,1
+javacore,1
+javascipt,1
+javascript java работа с большим объемом информации аналитическое мышление управление временем,1
+javase,1
+jave- core,1
+javа,1
+javа se,1
+jconsole,1
+jni,1
+job executor,1
+jooq,1
+js,1
+jse,1
+kafla,1
+keycloak,1
+kotlin​​​​​​​,1
+liferay,1
+logstash + elasticsearch,1
+low-level programming,1
+lua,1
+magnolia,1
+material design,1
+matlab,1
+maven/gradle,1
+maven/junit,1
+micrometer,1
+microservice,1
+microservis,1
+microsoft access,1
+middleware,1
+minio,1
+mock,1
+mockserver,1
+mpeg,1
+ms access,1
+ms powerpoint,1
+ms project,1
+ms visio,1
+ms visual studio,1
+msa,1
+mvvm,1
+mxf,1
+naumen,1
+netty,1
+network protocol,1
+nosql бд,1
+oc linux,1
+oozie,1
+openoffice,1
+opentext,1
+oracle 11g,1
+oracle database,1
+oracle pl,1
+osgi,1
+pa/hibernate,1
+pandas,1
+pine,1
+pinescript,1
+pipeline,1
+postgesql,1
+postgresql 9,1
+postgresql git java управление проектами java ee angular js wildfly apache solr командная работа уме,1
+postgress,1
+postgrsql,1
+presto,1
+product management,1
+project management,1
+project reactor,1
+projectreactor,1
+quality control,1
+r programming,1
+rabbit mq,1
+radis,1
+rds,1
+redmine,1
+release management,1
+rest-api,1
+restassured,1
+restful,1
+restful api,1
+retrofit,1
+retrofit2,1
+rhel,1
+route53,1
+rxandroid,1
+sap,1
+scp,1
+scylladb,1
+selenium/selenide,1
+selenoid,1
+serverside,1
+service desk,1
+ses,1
+similar,1
+smart-contract,1
+sns,1
+sprig boot,1
+spring batch,1
+spring boot framework,1
+spring bot,1
+spring jdbc,1
+spring web reactive,1
+spring webflux,1
+spring-web-services,1
+spring/spring boot,1
+spting data,1
+sql server,1
+sqlite,1
+sqoop,1
+stream api,1
+struts 2,1
+swift,1
+tarantool,1
+tdd,1
+team foundation server,1
+team management,1
+teambuilding,1
+teamplayer,1
+test automation,1
+testcontainers,1
+testrail,1
+tfs,1
+transact-sql,1
+ubuntu server,1
+ui,1
+ui тестирование,1
+unit тесты,1
+vaadin 8,1
+video transcoding,1
+visual c++,1
+visual studio,1
+vkontakte api,1
+vue.js,1
+web,1
+web services,1
+web-разработка,1
+weblogic,1
+wsdl,1
+wsdl/xsd/xml,1
+xhtml,1
+xml/json,1
+yandex maps api,1
+yandex.cloud,1
+yii,1
+yourkit,1
+английский язык (intermediate),1
+английский язык (upper-intermediate),1
+английский — a1 — начальный,1
+аутсорсинг,1
+базовые знания sql,1
+внутренний контроль,1
+высоконагруженные системы,1
+геосервисы,1
+грамотная речь,1
+деловая коммуникация,1
+диалект sql,1
+дизайн,1
+желание учиться и развиваться,1
+знание английского языка,1
+командная работа,1
+коммуникабильность,1
+коучинг,1
+курсы по программированию,1
+локализация продукта,1
+мaven,1
+математическое моделирование,1
+методист,1
+многопользовательский,1
+многопоточность,1
+мобильность,1
+мосбиржа,1
+написание текстов,1
+оптимизация бизнес-процессов,1
+организационное развитие,1
+ориентация на клиента,1
+ос linux,1
+оформление документации,1
+планирование,1
+подготовка документации для сертификации игровых моделей,1
+пользователь пк,1
+программирование java,1
+проектирование по,1
+работа в условиях многозадачности,1
+работа с банками,1
+разработка платформы,1
+рбд,1
+регрессивное тестирование,1
+ручное тестирование,1
+с#,1
+"с/с++, java",1
+сети,1
+системное программирование,1
+системы контроля версий,1
+способность обучать других,1
+техническая документация,1
+удаденная работа,1
+"умение оценивать объем работ, планировать рабочее время",1
+умение принимать решения,1
+умение работать в условиях многозадачности,1
+управление командой разработчиков,1
+управленческие навыки,1
+целеустремленность,1
+шаблоны проектирования,1
+эффективность,1

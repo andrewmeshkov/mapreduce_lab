@@ -1,0 +1,47 @@
+rustfs 1.1.0 127.0.0.1:19283 disk1 disk2 disk3 disk4
+create_bucket hh-lake 200
+s3://hh-lake/raw/jobs.jsonl 1330546 SHA256 7ca93946cac95f1ba836d2d165ee4b1d86c43cb72c7b5e15de87774caa645114
+Java | head_object 1330546 bytes
+range_bytes 16384 batches 82
+base 0.7796 s 62.46 MiB
+base SHA256 4d6febdab42424b2292e0f87726a2cfc94b085ab36b3d6d8b95f2e241ce25c23
+attempt 1 base different keys 0
+range_bytes 262144 batches 6
+fast 0.2825 s 67.49 MiB
+attempt 1 fast different keys 0
+sql 0.4825 s 101.98 MiB
+sql SHA256 4d6febdab42424b2292e0f87726a2cfc94b085ab36b3d6d8b95f2e241ce25c23
+attempt 1 sql different keys 0
+range_bytes 262144 batches 6
+fast 0.2794 s 67.4 MiB
+attempt 2 fast different keys 0
+sql 0.4111 s 100.72 MiB
+attempt 2 sql different keys 0
+range_bytes 16384 batches 82
+base 0.6437 s 62.66 MiB
+attempt 2 base different keys 0
+sql 0.4094 s 101.54 MiB
+attempt 3 sql different keys 0
+range_bytes 16384 batches 82
+base 0.6344 s 62.27 MiB
+attempt 3 base different keys 0
+range_bytes 262144 batches 6
+fast 0.2618 s 67.56 MiB
+attempt 3 fast different keys 0
+mapper 0 failed; discarded partial counts; retry=1
+range_bytes 262144 batches 6
+fault 0.2822 s 69.86 MiB
+attempt 4 fault different keys 0
+matched 2078 with skills 1703 with salary 522
+k 1 distinct 692 occurrences 10181
+k 2 distinct 9593 occurrences 36329
+k 3 distinct 58173 occurrences 120817
+[['Москва', 923, 197, 220000.0, 751], ['Санкт-Петербург', 381, 94, 200000.0, 303], ['Новосибирск', 125, 37, 178800.0, 88]]
+verified results/java/pay2.csv 26490
+verified results/java/pay3.csv 76299
+verified results/java/profile.csv 425
+verified results/java/regional_top.csv 4932
+verified results/java/regions.csv 164
+verified results/java/top1.csv 13032
+verified results/java/top2.csv 254172
+verified results/java/top3.csv 2027972
